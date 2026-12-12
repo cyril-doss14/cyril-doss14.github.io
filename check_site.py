@@ -24,7 +24,7 @@ class Portfolio(HTMLParser):
 document = Portfolio()
 document.feed(Path("index.html").read_text(encoding="utf-8"))
 code = {u for u in document.links if u.startswith("https://github.com/cyril-doss14/")}
-assert document.cards == len(code) == 10
+assert document.cards == len(code) == 11
 for link in document.links:
     url = urlsplit(link)
     if not url.scheme and not url.netloc:
