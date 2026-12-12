@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Cyril Doss Isac Joseph’s data science and ML engineering portfolio">
+  <title>Cyril Doss Isac Joseph · Data science portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#projects">Skip to projects</a>
+<header class="shell hero">
+  <p class="eyebrow">Data science &amp; ML engineering</p>
+  <h1>Cyril Doss<br>Isac Joseph</h1>
+  <p class="intro">MSc Data Science, University of Surrey. I build and evaluate models and the systems that run them.</p>
+  <nav aria-label="Profile links">
+    <a class="button primary" href="cyril-doss-isac-joseph-cv.pdf">CV (PDF)</a>
+    <a class="button" href="https://www.linkedin.com/in/cyril-doss-i-/">LinkedIn</a>
+    <a class="button" href="https://github.com/cyril-doss14">GitHub</a>
+  </nav>
+</header>
+<main class="shell" id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <article class="project">
+      <p class="category">Forecasting</p>
+      <h3>Grocery demand forecasting</h3>
+      <p>LightGBM cut held-out RMSLE from 0.596 to 0.292 against a seasonal baseline.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/grocery-demand-forecasting" aria-label="Code for Grocery demand forecasting">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Risk modelling</p>
+      <h3>Motor claims frequency</h3>
+      <p>LightGBM reduced held-out mean Poisson deviance from 0.593 to 0.572 versus a Poisson GLM.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/motor-claims-glm-vs-gbm" aria-label="Code for Motor claims frequency">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Model monitoring</p>
+      <h3>Card fraud and drift</h3>
+      <p>The stability rule retained 0.50. Holdout cost was 3,241 simulated units versus 3,513 at 0.02.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/card-fraud-drift-detector" aria-label="Code for Card fraud and drift">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Retrieval</p>
+      <h3>GOV.UK guidance search</h3>
+      <p>BM25 and hybrid retrieval found an expected source in the top five for 12 of 12 labelled questions.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/rag-assistant-eval" aria-label="Code for GOV.UK guidance search">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Data engineering</p>
+      <h3>NYC taxi pipeline</h3>
+      <p>The January 2024 pipeline retained 2,825,472 trips after validation and cleaning.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/pyspark-airflow-pipeline" aria-label="Code for NYC taxi pipeline">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Analytics engineering</p>
+      <h3>UK rail warehouse</h3>
+      <p>Six dbt models processed 31,653 sample journeys and passed 15 data tests.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/uk-rail-dbt-warehouse" aria-label="Code for UK rail warehouse">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Experimentation</p>
+      <h3>Cookie Cats A/B analysis</h3>
+      <p>Flagged a sample-ratio mismatch in an experiment covering 90,189 players.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/ab-test-analysis-kit" aria-label="Code for Cookie Cats A/B analysis">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Ranking</p>
+      <h3>Job–CV ranking</h3>
+      <p>Hybrid retrieval reached 0.705 NDCG@10 and 0.699 precision@10 with job-family labels.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/job-cv-matcher" aria-label="Code for Job–CV ranking">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Data quality</p>
+      <h3>Ledger reconciliation</h3>
+      <p>Detected 51 of 51 seeded discrepancies in synthetic ledger and reporting data.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/ledger-reconciliation" aria-label="Code for Ledger reconciliation">Code</a>
+      </div>
+    </article>
+    <article class="project">
+      <p class="category">Speech recognition</p>
+      <h3>Speech recognition by accent</h3>
+      <p>Word error rate fell from 64.3% to 59.9% on a quick run of 80 held-out EdAcc clips.</p>
+      <div class="actions">
+        <span class="button pending" aria-label="Try it, demo pending">Try it <small>· pending</small></span>
+        <a class="button" href="https://github.com/cyril-doss14/accented-asr-whisper" aria-label="Code for Speech recognition by accent">Code</a>
+      </div>
+    </article>
+  </div>
+</main>
+</body>
+</html>
