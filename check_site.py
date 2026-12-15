@@ -9,6 +9,8 @@ import pymupdf
 
 # Assemble the terms so the check can scan its own source.
 blocked = re.compile(rb"(?:pi" rb"sence|18\s+" rb"months)", re.IGNORECASE)
+PUBLIC_CV = Path("cyril-doss-isac-joseph-cv.pdf")
+PORTFOLIO_URL = "https://cyril-doss14.github.io"
 
 
 def check_public_content():
@@ -25,6 +27,8 @@ def check_public_content():
                 text = "\n".join(page.get_text(sort=True) for page in pdf)
                 if "\u00ad" in text:
                     raise SystemExit(f"Soft hyphen (U+00AD) in PDF text: {path}")
+                if path == PUBLIC_CV and PORTFOLIO_URL not in text.split():
+                    raise SystemExit(f"Portfolio URL must extract as {PORTFOLIO_URL}: {path}")
                 metadata = "\n".join(str(value) for value in pdf.metadata.values())
                 found = found or blocked.search(f"{text}\n{metadata}".encode("utf-8"))
         if found:
@@ -61,5 +65,5 @@ for link in document.links:
             assert Path(url.path).is_file(), link
         if url.fragment:
             assert url.fragment in document.ids, link
-assert Path("cyril-doss-isac-joseph-cv.pdf").read_bytes().startswith(b"%PDF-")
+assert PUBLIC_CV.read_bytes().startswith(b"%PDF-")
 check_public_content()
