@@ -1,7 +1,34 @@
 """Check project links, site assets and the public CV without browser dependencies."""
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 from urllib.parse import urlsplit
+
+import pymupdf
+
+
+# Assemble the terms so the check can scan its own source.
+blocked = re.compile(rb"(?:pi" rb"sence|18\s+" rb"months)", re.IGNORECASE)
+
+
+def check_public_content():
+    violations = []
+    for path in sorted(Path(".").rglob("*")):
+        if ".git" in path.parts or not path.is_file():
+            continue
+        content = path.read_bytes()
+        found = blocked.search(content)
+        if path.suffix.lower() == ".pdf" or content.startswith(b"%PDF-"):
+            with pymupdf.open(stream=content, filetype="pdf") as pdf:
+                if pdf.is_encrypted:
+                    raise SystemExit(f"Could not inspect encrypted PDF: {path}")
+                text = "\n".join(page.get_text(sort=True) for page in pdf)
+                metadata = "\n".join(str(value) for value in pdf.metadata.values())
+                found = found or blocked.search(f"{text}\n{metadata}".encode("utf-8"))
+        if found:
+            violations.append(str(path))
+    if violations:
+        raise SystemExit("Restricted CV wording in:\n" + "\n".join(violations))
 
 
 class Portfolio(HTMLParser):
@@ -33,3 +60,4 @@ for link in document.links:
         if url.fragment:
             assert url.fragment in document.ids, link
 assert Path("cyril-doss-isac-joseph-cv.pdf").read_bytes().startswith(b"%PDF-")
+check_public_content()
