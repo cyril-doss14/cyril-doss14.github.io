@@ -23,6 +23,8 @@ def check_public_content():
                 if pdf.is_encrypted:
                     raise SystemExit(f"Could not inspect encrypted PDF: {path}")
                 text = "\n".join(page.get_text(sort=True) for page in pdf)
+                if "\u00ad" in text:
+                    raise SystemExit(f"Soft hyphen (U+00AD) in PDF text: {path}")
                 metadata = "\n".join(str(value) for value in pdf.metadata.values())
                 found = found or blocked.search(f"{text}\n{metadata}".encode("utf-8"))
         if found:
