@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-25",
+  "label": "Friday, 25 December 2026",
+  "number": "001",
+  "cutoff": "Christmas Day · Early London edition",
+  "articles": [
+    {
+      "id": "oversight",
+      "desk": "AI Desk",
+      "kind": "Reporting & analysis",
+      "date": "24 Dec 2026",
+      "title": "The AI race turns to the question of control",
+      "dek": "The debate over stronger oversight returns as AI systems gain more independence.",
+      "body": [
+        "Sam Altman called for stronger federal oversight of AI on 24 December, according to Associated Press. This is a call for regulation, not a newly enacted policy.",
+        "OpenAI separately published an incident analysis on 23 December concerning an experimental internal agent system. The company says it paused use on 19 December. A system capable of completing long workflows also needs reliable limits, checks and monitoring.",
+        "Leaderboards tell us something about intelligence. They tell us considerably less about whether a system should be left unattended with the keys to the office."
+      ],
+      "sources": [
+        [
+          "Associated Press",
+          "https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f"
+        ],
+        [
+          "OpenAI incident analysis",
+          "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        ]
+      ]
+    },
+    {
+      "id": "chips",
+      "desk": "Technology",
+      "kind": "Reporting",
+      "date": "24 Dec 2026",
+      "title": "The chip race has a decidedly political Christmas",
+      "dek": "Washington moves towards tighter AI-chip export controls.",
+      "body": [
+        "Politico reported on Christmas Eve that President Donald Trump said he would sign legislation tightening US export controls on advanced AI chips. His stated intention is not proof of enactment.",
+        "The AI industry still depends on physical hardware. For developers, the availability of accelerators and the cost of cloud computing remain practical constraints, even when the software improves."
+      ],
+      "sources": [
+        [
+          "Politico",
+          "https://www.politico.com/news/2026/12/24/trump-tells-nbc-he-will-sign-chip-export-control-legislation-01227849"
+        ],
+        [
+          "Reuters · background",
+          "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-23/"
+        ]
+      ]
+    },
+    {
+      "id": "glm",
+      "desk": "Model Watch",
+      "kind": "Checkpoint update",
+      "date": "24 Dec 2026",
+      "title": "Z.ai expands the GLM-5.4 model family",
+      "dek": "The developer confirms a new FP8 checkpoint.",
+      "body": [
+        "Z.ai's GLM-5.4 model card describes its Loop Transformer architecture. The developer confirmed an FP8 checkpoint release in its Hugging Face discussion on 24 December.",
+        "This is a weight update, not a new flagship launch or proof of improved reasoning. Check the model card, licence and accelerator requirements before deploying it. Hosted pricing and UK access for the checkpoint have not been independently checked."
+      ],
+      "sources": [
+        [
+          "Model card",
+          "https://huggingface.co/zai-org/GLM-5.4"
+        ],
+        [
+          "Developer discussion",
+          "https://huggingface.co/zai-org/GLM-5.4/discussions/5"
+        ]
+      ]
+    },
+    {
+      "id": "spatial",
+      "desk": "Science & Research",
+      "kind": "Preprint · context",
+      "date": "23 Dec 2026",
+      "title": "A shared memory for the three-dimensional world",
+      "dek": "Researchers investigate a common representation for spatial tasks.",
+      "body": [
+        "The Memor preprint proposes a flexible shared memory for reconstruction, navigation and other spatial tasks. The authors report promising results from a six-billion-parameter system.",
+        "The findings are author-reported and are not a generally available consumer product. The submission predates this edition's strict 24-hour window and is included as research context."
+      ],
+      "sources": [
+        [
+          "Original preprint",
+          "https://arxiv.org/abs/2612.38632"
+        ]
+      ]
+    },
+    {
+      "id": "future",
+      "desk": "Future",
+      "kind": "Analysis",
+      "date": "25 Dec 2026",
+      "title": "A whole new world. Some assembly required.",
+      "dek": "A convincing image and a convincing world are not the same thing.",
+      "body": [
+        "World models aim to reconstruct, generate or simulate environments. A useful explorable city requires accurate scale, consistent objects, camera movement and geometry that can be edited or exported.",
+        "A model writing a Three.js or Blender script is using a software workflow. That is not necessarily the same as a native world-generation system. A particularly attractive JPEG will not let you walk around the building.",
+        "Start with the required output: a playable game, a digital twin or a cinematic render. All three are worthwhile; each has different requirements."
+      ],
+      "sources": [
+        [
+          "World Labs Atlas · background",
+          "https://worldlabs.ai/blog/atlas"
+        ]
+      ]
+    },
+    {
+      "id": "gpt-watch",
+      "desk": "Model Watch",
+      "kind": "Earlier release · context",
+      "date": "11 Dec 2026 API release",
+      "title": "GPT-6.3 Astra: beyond text and code",
+      "dek": "A flagship model aimed at engineering, design and longer-running workflows.",
+      "body": [
+        "OpenAI's announcement describes stronger coding, visual design and research relative to GPT-6.2 Astra. Audio inputs are supported through the Responses API, while video inspection involves a video-understanding tool, according to the release documentation.",
+        "The practical opportunity is to combine visual references with executable code and verification. A model generating a 3D scene through code is not automatically a photorealistic world generator. Access depends on the environment, tools and plan.",
+        "This is earlier release context, not a new launch today. Check the official documentation for exact API access and pricing."
+      ],
+      "sources": [
+        [
+          "OpenAI announcement",
+          "https://openai.com/index/introducing-gpt-6-3-astra/"
+        ],
+        [
+          "API model reference",
+          "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        ],
+        [
+          "Model release notes",
+          "https://help.openai.com/en/articles/9624314-model-release-notes"
+        ]
+      ]
+    },
+    {
+      "id": "claude-watch",
+      "desk": "Model Watch",
+      "kind": "Earlier release · context",
+      "date": "21 Dec 2026",
+      "title": "Claude 5.6 gets serious about space",
+      "dek": "Opus and Sonnet improve spatial tasks and coding.",
+      "body": [
+        "Anthropic announced Opus 5.6 and Sonnet 5.6 on 21 December, describing improvements in visual reasoning, spatial work and programming. It says per-token prices remain unchanged.",
+        "The feature worth investigating is Claude 3D Builds, an artifact format powered by improved spatial abilities. Test whether your model can actually be exported and edited. A pleasant screenshot is not a substitute for a usable file.",
+        "Availability and offers vary by account. The reported benchmarks are Anthropic's own results."
+      ],
+      "sources": [
+        [
+          "Anthropic announcement",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        ],
+        [
+          "Opus details",
+          "https://www.anthropic.com/claude/opus"
+        ],
+        [
+          "Sonnet details",
+          "https://www.anthropic.com/claude/sonnet"
+        ]
+      ]
+    },
+    {
+      "id": "gemini-watch",
+      "desk": "Model Watch",
+      "kind": "Earlier release · context",
+      "date": "18 Dec 2026 · updated 23 Dec",
+      "title": "Gemini Helium makes a case for doing more with less",
+      "dek": "Google targets faster, cheaper agentic workflows.",
+      "body": [
+        "Google announced Gemini Helium on 18 December. In its own evaluation, it reports more than 40% fewer output tokens than Hydrogen at comparable intelligence under the stated settings.",
+        "Google describes a model designed for repeated tasks and scoped edits. Compare cost per successfully completed task, rather than merely cost per token. A cheap answer requiring five corrections can become rather expensive.",
+        "The announcement was updated on 23 December. Consult it for the latest access, regional and pricing conditions."
+      ],
+      "sources": [
+        [
+          "Google announcement",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        ]
+      ]
+    },
+    {
+      "id": "feature-output",
+      "desk": "Feature Watch",
+      "kind": "Practical discovery · not breaking news",
+      "date": "Reviewed 25 Dec 2026",
+      "title": "A PowerPoint, not a picture of a PowerPoint",
+      "dek": "The useful upgrade is often a file you can actually edit.",
+      "body": [
+        "Z.ai's AutoClaw documentation describes a presentation design and export workflow, including PPTX. Its vendor walkthrough demonstrates using GLM for a pitch deck. This does not prove the capability is native to every GLM model.",
+        "Try an eight-slide presentation using a real table, editable charts and speaker notes. Open the exported file in PowerPoint and change a chart value. A flattened slide image does not pass the test.",
+        "Check plan, regional access and pricing in the app. We have not independently reproduced the tutorial."
+      ],
+      "sources": [
+        [
+          "AutoClaw documentation",
+          "https://autoclaw.z.ai/en/docs/work-experts/design-preview-export/"
+        ],
+        [
+          "Vendor walkthrough",
+          "https://autoclaw.z.ai/en/blog/tutorial/autoclaw-ai-startup-pitch-deck/"
+        ]
+      ]
+    },
+    {
+      "id": "lab",
+      "desk": "The Lab",
+      "kind": "Original experiment",
+      "date": "25 Dec 2026",
+      "title": "Three AI assistants, one scene, no excuses",
+      "dek": "A repeatable test for actual 3D development.",
+      "body": [
+        "Give ChatGPT, Claude and Gemini the same brief: a small coastal plaza with three buildings, camera navigation, realistic proportions and no external assets required.",
+        "Score first-run success, visual quality, responsiveness on a phone and manual fixes. Then request the same architectural change from each assistant. Record versions, costs, screenshots and failures.",
+        "A reproducible result is considerably more useful than declaring a winner from a single attractive screenshot."
+      ],
+      "sources": []
+    },
+    {
+      "id": "career",
+      "desk": "Personal Edge",
+      "kind": "Original guidance",
+      "date": "25 Dec 2026",
+      "title": "The skill that outlasts the model leaderboard",
+      "dek": "Make evaluation an engineering habit.",
+      "body": [
+        "Build a small evaluation harness around document extraction or data analysis. Use a fixed dataset and measure correctness, latency, cost and failure modes.",
+        "A good portfolio shows how the model failed and how you improved the workflow. Include representative inputs, reproducible tests and a short analysis of trade-offs. Start with ten examples and add harder cases after the basics work."
+      ],
+      "sources": []
+    }
+  ],
+  "script": "Good morning. This is The Morning Dispatch, from The Daily Brief. Intelligence without the nonsense.\n\nThe AI race turns to the question of control. Sam Altman called for stronger federal oversight of AI on 24 December, according to Associated Press. This is a call for regulation, not a newly enacted policy. OpenAI separately published an incident analysis on 23 December concerning an experimental internal agent system. The company says it paused use on 19 December. A system capable of completing long workflows also needs reliable limits, checks and monitoring. Leaderboards tell us something about intelligence. They tell us considerably less about whether a system should be left unattended with the keys to the office.\n\nThe chip race has a decidedly political Christmas. Politico reported on Christmas Eve that President Donald Trump said he would sign legislation tightening US export controls on advanced AI chips. His stated intention is not proof of enactment. The AI industry still depends on physical hardware. For developers, the availability of accelerators and the cost of cloud computing remain practical constraints, even when the software improves.\n\nZ.ai expands the GLM-5.4 model family. Z.ai's GLM-5.4 model card describes its Loop Transformer architecture. The developer confirmed an FP8 checkpoint release in its Hugging Face discussion on 24 December. This is a weight update, not a new flagship launch or proof of improved reasoning. Check the model card, licence and accelerator requirements before deploying it. Hosted pricing and UK access for the checkpoint have not been independently checked.\n\nA shared memory for the three-dimensional world. The Memor preprint proposes a flexible shared memory for reconstruction, navigation and other spatial tasks. The authors report promising results from a six-billion-parameter system. The findings are author-reported and are not a generally available consumer product. The submission predates this edition's strict 24-hour window and is included as research context.\n\nA whole new world. Some assembly required.. World models aim to reconstruct, generate or simulate environments. A useful explorable city requires accurate scale, consistent objects, camera movement and geometry that can be edited or exported. A model writing a Three.js or Blender script is using a software workflow. That is not necessarily the same as a native world-generation system. A particularly attractive JPEG will not let you walk around the building. Start with the required output: a playable game, a digital twin or a cinematic render. All three are worthwhile; each has different requirements.\n\nGPT-6.3 Astra: beyond text and code. OpenAI's announcement describes stronger coding, visual design and research relative to GPT-6.2 Astra. Audio inputs are supported through the Responses API, while video inspection involves a video-understanding tool, according to the release documentation. The practical opportunity is to combine visual references with executable code and verification. A model generating a 3D scene through code is not automatically a photorealistic world generator. Access depends on the environment, tools and plan. This is earlier release context, not a new launch today. Check the official documentation for exact API access and pricing.\n\nClaude 5.6 gets serious about space. Anthropic announced Opus 5.6 and Sonnet 5.6 on 21 December, describing improvements in visual reasoning, spatial work and programming. It says per-token prices remain unchanged. The feature worth investigating is Claude 3D Builds, an artifact format powered by improved spatial abilities. Test whether your model can actually be exported and edited. A pleasant screenshot is not a substitute for a usable file. Availability and offers vary by account. The reported benchmarks are Anthropic's own results.\n\nGemini Helium makes a case for doing more with less. Google announced Gemini Helium on 18 December. In its own evaluation, it reports more than 40% fewer output tokens than Hydrogen at comparable intelligence under the stated settings. Google describes a model designed for repeated tasks and scoped edits. Compare cost per successfully completed task, rather than merely cost per token. A cheap answer requiring five corrections can become rather expensive. The announcement was updated on 23 December. Consult it for the latest access, regional and pricing conditions.\n\nA PowerPoint, not a picture of a PowerPoint. Z.ai's AutoClaw documentation describes a presentation design and export workflow, including PPTX. Its vendor walkthrough demonstrates using GLM for a pitch deck. This does not prove the capability is native to every GLM model. Try an eight-slide presentation using a real table, editable charts and speaker notes. Open the exported file in PowerPoint and change a chart value. A flattened slide image does not pass the test. Check plan, regional access and pricing in the app. We have not independently reproduced the tutorial.\n\nThree AI assistants, one scene, no excuses. Give ChatGPT, Claude and Gemini the same brief: a small coastal plaza with three buildings, camera navigation, realistic proportions and no external assets required. Score first-run success, visual quality, responsiveness on a phone and manual fixes. Then request the same architectural change from each assistant. Record versions, costs, screenshots and failures. A reproducible result is considerably more useful than declaring a winner from a single attractive screenshot.\n\nThe skill that outlasts the model leaderboard. Build a small evaluation harness around document extraction or data analysis. Use a fixed dataset and measure correctness, latency, cost and failure modes. A good portfolio shows how the model failed and how you improved the workflow. Include representative inputs, reproducible tests and a short analysis of trade-offs. Start with ten examples and add harder cases after the basics work.\n\nThat's today's edition. Thank you for listening.",
+  "audio": null
+}

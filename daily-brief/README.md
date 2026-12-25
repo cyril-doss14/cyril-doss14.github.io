@@ -1,0 +1,4 @@
+# The Daily Brief
+Public independent newspaper in /daily-brief/. Do not modify portfolio root or commit subscriber information.
+
+Daily issue: create editions/YYYY-MM-DD.json matching the initial issue schema: date,label,number,cutoff,articles[{id,desk,kind,date,title,dek,body:string[],sources:[label,url][] }],script,audio (null unless an actual publicly accessible recording). Append the entry to editions.json and set latest; preserve earlier entries. The website loads the index and issue dynamically. For future static fallback updates rebuild index.html. Use a scoped service worker; installation requires HTTPS. Device narration is used until an actual recorded audio file can be uploaded.
