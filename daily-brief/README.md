@@ -10,3 +10,10 @@ Reader navigation: save each article's originating front-page history entry, exa
 Audio playback: prefer real recorded audio when the issue contains a valid audio URL. Otherwise use device narration initiated synchronously by the Listen button, with explicit playback state and error reporting. Never silently cancel playback on an unchanged edition refresh. Do not claim device narration is an uploaded podcast recording.
 
 Standalone refresh: the masthead and article toolbar have a Refresh control, foreground resume/focus and reconnect recheck the edition, and a foreground-only fallback timer covers missed iOS resume events. Publish a complete dated JSON and its editions.json index update in one commit, then verify the deployed raw index and issue and the latest front page. If no current-day edition is published, the status explicitly names the latest published date. Preserve bookmarks, dark theme and old date-specific article links on cache upgrades.
+
+## Reader and home-screen QA (v8)
+- Versioned app shell is precached including the reader. Cached edition content can render immediately, while fresh JSON is checked in the background. The worker never serves stale JSON. Pinning an archive or story must preserve its date.
+- Tap a story below the fold, then Back to newspaper; the exact anchor and filter state should be restored. Manual Refresh in both locations must not clear bookmarks or scroll. Open the archive and verify the issue number remains pinned. Test reconnect and offline after viewing an edition, including an article URL that was never opened before.
+- The Morning Dispatch uses the device's text-to-speech when no audio file is supplied. Browser voice availability varies; transcript is always the fallback. Don't advertise a recording unless a playable audio file exists. Check Listen, Pause, Resume, Stop, speed and transcript on a physical iPhone before calling device playback verified.
+
+Reading progress is local-only: mark a story read or unread explicitly, see count for each edition, and Continue reading resumes the last unfinished story from its saved device scroll position.
