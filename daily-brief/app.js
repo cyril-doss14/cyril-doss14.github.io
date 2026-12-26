@@ -7,7 +7,7 @@ if(dispatchController)dispatchController.stop();dispatchKey=key;
 $('#transcript').innerHTML=(script||'No transcript supplied.').split('\n\n').map(x=>'<p>'+E(x)+'</p>').join('');
 let playing=false,paused=false,session=0,utterances=[],started=false,timer=null,kind='speech'; const audioHeading=$('#podcasts h2');if(audioHeading)audioHeading.textContent='Listen to this edition';
 const synth=window.speechSynthesis,Speech=window.SpeechSynthesisUtterance;
-function sayStatus(t){status.textContent=t}
+function sayStatus(t){status.textContent=t}function revealTranscript(){const details=$('#transcript')?.closest('details');if(details)details.open=true}
 function controls(){play.disabled=false;play.textContent=paused?'▶ Resume':playing?'Playing…':'▶ Listen';play.disabled=playing&&!paused;pause.disabled=!playing;pause.textContent=paused?'Resume':'Pause';stop.disabled=!playing}
 function clearTimer(){if(timer!==null){clearTimeout(timer);timer=null}}
 function finish(message){clearTimer();playing=false;paused=false;started=false;utterances=[];controls();if(message)sayStatus(message)}
@@ -16,9 +16,9 @@ session++;clearTimer();if(kind==='recording'){p.pause();try{p.currentTime=0}catc
 finish(message)}
 dispatchController={stop:()=>halt('')};
 function chunks(text){let out=[],part='';const sentences=text.match(/[^.!?\n]+(?:[.!?]+|$)|[.!?]+/g)||[text];for(let sentence of sentences){sentence=sentence.trim();if(!sentence)continue;const words=sentence.split(/\s+/);for(let w of words){if(part.length+w.length>175&&part){out.push(part);part=''}part+=(part?' ':'')+w}}if(part)out.push(part);return out}
-function prepareSpeech(message){kind='speech';p.hidden=true;p.removeAttribute('src');p.load();p.onplay=p.onpause=p.onended=p.onerror=null;play.disabled=!script||!synth||!Speech;pause.disabled=true;stop.disabled=true;play.textContent='▶ Listen';pause.textContent='Pause';if(!script)sayStatus('No audio or transcript is available for this edition.');else if(!synth||!Speech)sayStatus('This browser cannot play device narration. The full transcript is available below.');else sayStatus(message||'Device narration of this edition · tap Listen to start (not a recorded podcast).');}
+function prepareSpeech(message){kind='speech';p.hidden=true;p.removeAttribute('src');p.load();p.onplay=p.onpause=p.onended=p.onerror=null;play.disabled=!script||!synth||!Speech;pause.disabled=true;stop.disabled=true;play.textContent='▶ Listen';pause.textContent='Pause';if(!script)sayStatus('No audio or transcript is available for this edition.');else if(!synth||!Speech){sayStatus('This browser cannot play device narration. Read the transcript below.');revealTranscript();}else sayStatus(message||'Device narration of this edition · tap Listen to start (not a recorded podcast).');}
 function speechPlay(){
-if(!script||!synth||!Speech){sayStatus('Narration is unavailable. Read the transcript below.');return}
+if(!script||!synth||!Speech){sayStatus('Narration is unavailable. Read the transcript below.');revealTranscript();return}
 if(paused){try{synth.resume();paused=false;controls();sayStatus('Playing device narration')}catch{halt('Could not resume. Tap Listen to try again.')}return}
 if(playing)return;
 const id=++session;playing=true;paused=false;started=false;controls();sayStatus('Starting device narration…');
@@ -29,14 +29,14 @@ let count=0;
 for(let u of utterances){
 u.onstart=()=>{if(id!==session)return;started=true;clearTimer();sayStatus('Playing device narration · '+Math.min(count+1,utterances.length)+' / '+utterances.length);};
 u.onend=()=>{if(id!==session)return;count++;if(count===utterances.length)finish('Bulletin finished · tap Listen to replay');};
-u.onerror=ev=>{if(id!==session)return;session++;try{synth.cancel()}catch{}finish('Narration could not play'+(ev.error?' ('+ev.error+')':'')+'. Tap Listen to retry, or read the transcript.');};
+u.onerror=ev=>{if(id!==session)return;session++;try{synth.cancel()}catch{}finish('Device narration is unavailable on this browser. You can retry Listen, or read the transcript below.');revealTranscript();};
 }
-timer=setTimeout(()=>{if(id===session&&!started&&!paused){halt('Your browser did not start narration. Tap Listen again, or open the website in Safari.')}},7000);
+timer=setTimeout(()=>{if(id===session&&!started&&!paused){halt('Your device did not start narration. Try Listen again or read the transcript below.');revealTranscript()}},7000);
 // Keep references to all utterances and enqueue inside the direct tap.
 // Avoid cancel() immediately before speak() and asynchronous voice discovery.
 if(synth.paused)synth.resume();
 for(let u of utterances){if(id!==session)break;synth.speak(u)}
-}catch(err){halt('Unable to start narration. Tap Listen to retry.')}
+}catch(err){halt('Unable to start narration. Tap Listen to retry or read the transcript below.');revealTranscript()}
 }
 function recordedPlay(){if(paused||!playing){p.play().catch(()=>{halt('Recording could not start. Tap Listen to retry.');});}}
 play.onclick=()=>kind==='recording'?recordedPlay():speechPlay();
@@ -126,7 +126,7 @@ function refresh({manual=false}={}){
  if(manual)updateWorker(true);if(checking)return checking;
  refreshControl(true);checking=refreshEdition().finally(()=>{checking=null;refreshControl(false)});return checking;
 }
-const foreground=()=>{if(document.visibilityState==='visible'){updateWorker();refresh()}};
+const foreground=()=>{if(document.visibilityState==='visible'){if(!isReader&&currentEdition)editionProgress(currentEdition);updateWorker();refresh()}};
 setupReturnNavigation();if($('#refresh'))$('#refresh').addEventListener('click',()=>refresh({manual:true}));
 refresh();document.addEventListener('visibilitychange',foreground);window.addEventListener('pageshow',e=>{if(e.persisted)foreground()});
 window.addEventListener('focus',()=>{if(document.visibilityState==='visible'&&Date.now()-lastCheck>3000)foreground()});window.addEventListener('online',foreground);

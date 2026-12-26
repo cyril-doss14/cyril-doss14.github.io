@@ -1,7 +1,7 @@
-const CACHE='tdb-v8';
+const CACHE='tdb-v9';
 const base=()=>new URL(self.registration.scope);
 const url=path=>new URL(path,base()).href;
-const shellPaths=['index.html','reader.html','style.css?v=8','app.js?v=8'];
+const shellPaths=['index.html','reader.html','style.css?v=9','app.js?v=9'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  // Prepare both app shells, including reader, so any cached edition can be read offline.
  const cache=await caches.open(CACHE);
