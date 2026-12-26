@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-26",
+  "label": "Saturday, 26 December 2026",
+  "number": "002",
+  "cutoff": "Boxing Day · 08:35 GMT · London edition",
+  "articles": [
+    {
+      "id": "editable-films",
+      "desk": "AI Desk",
+      "kind": "The Big Story · Reporting & analysis",
+      "date": "25 Dec 2026 · project released 24 Dec",
+      "title": "Beyond pixels: NVIDIA’s AI agents build editable films",
+      "dek": "An open framework produces actual 3D scenes, physics simulations and camera animations. The catch? A rather substantial computing bill.",
+      "body": [
+        "NVIDIA’s research team has released Nano Code2Video, a workflow in which coding agents produce scene-building programs rather than individual video frames. Its harness coordinates scene construction and renders Blender output on a GPU cluster. Geometry, objects, animation and cameras can be modified in the source instead of asking a video generator to reproduce a shot from scratch.",
+        "In the project’s forty-second rally demonstration, researchers report 515 recorded model sessions, about 6.281 billion tokens, $4,518.60 in model costs and 731.30 allocated GPU hours. The model figure excludes GPU charges; the GPU time includes allocated capacity between renders. These are production records, not a general price for forty seconds of video.",
+        "The team reports average reductions across 23 paired video comparisons: code size fell 51.4%, session token usage 68.7% and model cost 53.2%. These figures come from the developers’ own comparisons, not an independent evaluation.",
+        "The important distinction is editability. A filmmaker can revise camera movement or underlying geometry rather than treating each shot as a fixed collection of pixels. At this level of expenditure, however, the artificial intelligence has not yet eliminated the need for a producer."
+      ],
+      "sources": [
+        [
+          "NVIDIA research repository and production figures",
+          "https://github.com/NVlabs/nanolize"
+        ],
+        [
+          "Harness results and limitations",
+          "https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md"
+        ]
+      ]
+    },
+    {
+      "id": "ling-33",
+      "desk": "Model Watch",
+      "kind": "Model release · developer measurements",
+      "date": "25 Dec 2026",
+      "title": "Ling-3.3-flash: another heavyweight with a lightweight name",
+      "dek": "Ant Group’s inclusionAI has released a large multimodal model, with substantial developer-reported gains.",
+      "body": [
+        "The new Ling-3.3-flash checkpoint appeared on Christmas Day, as reflected in its dated Hugging Face commit history. It uses a mixture-of-experts architecture with 560 billion parameters overall, 25 billion active per token and a context window of one million tokens. It accepts text, images and video; the published weights carry an MIT licence.",
+        "The model card reports that its Artificial Analysis Intelligence Index increased from 30 to 41. Its Terminal-Bench-Science 0.1 score rose from 19.1% to 39.0%, and AutomationBench-AA from 64.4 to 78.7. The reported AA-Omniscience hallucination rate declined from 34.7% to 20.8%. Different benchmarks use different scales and the results are developer-reported.",
+        "Approximately one in five answers on that particular hallucination evaluation remains a substantial limitation. Nor do 25 billion active parameters mean that a normal laptop can host the model: the complete weights still need to be served. The documented serving recipes target multi-GPU hardware, including SGLang and vLLM. UK hosted availability and pricing have not been verified."
+      ],
+      "sources": [
+        [
+          "Official model card",
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        ],
+        [
+          "Dated model repository history",
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main"
+        ]
+      ]
+    },
+    {
+      "id": "fast-desktop-control",
+      "desk": "Feature Watch",
+      "kind": "Earlier research discovery",
+      "date": "22 Dec 2026",
+      "title": "Computer control in approximately 100 milliseconds",
+      "dek": "FlashCUA turns existing vision-language models into unusually responsive desktop agents on specialised hardware.",
+      "body": [
+        "Carnegie Mellon researchers Pranjal Aggarwal and Sean Welleck published FlashCUA on 22 December. Their system sends screen data to an existing vision-language model and interprets its output as computer actions. The reported Qwen4-35B-A3B configuration achieves roughly 100 milliseconds per short screen-to-action turn on a single NVIDIA B300 GPU.",
+        "The project offers a Mac client and a modified serving stack. That does not make it a fully local Mac assistant: the headline measurements depend on the server hardware and network configuration. Use an isolated test desktop and read the deployment and privacy documentation.",
+        "The same technology can be compared with conventional coding-assistant workflows: a script that generates a Blender scene produces an editable artifact; a desktop agent executes interface actions; a browser-based Three.js project produces an interactive environment. These mechanisms solve different problems, and none should be described as a universal native world-generation capability.",
+        "For readers wanting to explore Nano Code2Video, start with the documented single-agent scene workflow and a small Blender scene. The full distributed film-production runs are not a practical first experiment on a personal computer."
+      ],
+      "sources": [
+        [
+          "CMU project write-up",
+          "https://cmu-l3.github.io/blog/2026/flashcua/"
+        ],
+        [
+          "FlashCUA source code",
+          "https://github.com/Pranjal2041/FlashCUA"
+        ],
+        [
+          "Nano Code2Video skill and harness",
+          "https://github.com/NVlabs/nanolize"
+        ]
+      ]
+    },
+    {
+      "id": "frontier-watch",
+      "desk": "AI Desk",
+      "kind": "Monitoring summary · not a launch bulletin",
+      "date": "26 Dec 2026",
+      "title": "The Boxing Day frontier watch",
+      "dek": "The wider release calendar is quieter than the volume of headlines suggests.",
+      "body": [
+        "The strongest fresh release identified in the morning scan is inclusionAI’s Ling-3.3-flash. NVIDIA’s editable-film framework is fresh reporting on a project released earlier. FlashCUA, published on 22 December, is included as a separately dated practical research discovery.",
+        "The wider watchlist includes OpenAI, Anthropic, Google DeepMind, Microsoft, Meta, xAI, DeepSeek, Qwen, Mistral, NVIDIA, Apple, World Labs, Tencent, Moonshot, MiniMax and Z.ai. No additional fresh release from those providers is asserted here merely because an aggregator has republished an earlier announcement.",
+        "This is an editorial monitoring summary rather than a claim that each provider’s complete change history was independently audited. A dated first-party release or model card matters more than the date stamped on a later news story."
+      ],
+      "sources": [
+        [
+          "Ling-3.3-flash release history",
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main"
+        ],
+        [
+          "NVIDIA original project",
+          "https://github.com/NVlabs/nanolize"
+        ],
+        [
+          "FlashCUA publication date and experiments",
+          "https://cmu-l3.github.io/blog/2026/flashcua/"
+        ]
+      ]
+    },
+    {
+      "id": "open-weights-infrastructure",
+      "desk": "Technology",
+      "kind": "Analysis · infrastructure",
+      "date": "26 Dec 2026",
+      "title": "Open weights are not free infrastructure",
+      "dek": "An available model checkpoint is not the same as an inexpensive system.",
+      "body": [
+        "The release of a very large open-weight model illustrates the gap between obtaining a model and serving it. Deployments need memory for the weights, additional memory at run time, accelerators, networking, orchestration and cooling. Long context windows can add substantial runtime memory pressure.",
+        "For a rough weights-only estimate, multiply the total model parameters by the number of bytes per parameter. A 560-billion-parameter model at four bits per parameter needs about 280 GB of raw weight storage before quantisation metadata, activations, KV cache and serving overhead. This estimate does not prove that a particular compatible four-bit checkpoint exists.",
+        "Large mixture-of-experts models may lower the amount of computation used per token by activating fewer experts; they do not magically remove the memory cost of the remaining weights. Smaller local models with selective access to hosted models can still be a practical architecture for individual developers."
+      ],
+      "sources": [
+        [
+          "Official Ling-3.3-flash serving configurations",
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        ]
+      ]
+    },
+    {
+      "id": "systems-engineering",
+      "desk": "Science & Research",
+      "kind": "Research context · developer benchmark",
+      "date": "22 Dec 2026",
+      "title": "The intelligence is only half the system",
+      "dek": "FlashCUA’s fast reactions are the result of an engineered pipeline, not simply a larger model.",
+      "body": [
+        "The FlashCUA research improves responsiveness by combining model serving optimisations with more efficient action representations, screen transport and pipeline scheduling. The authors identify bottlenecks across the execution stack rather than treating generation speed as the only measure.",
+        "Fast reaction times and task completion are different outcomes. In the authors’ task evaluation, the Qwen4 configuration scored 75.8% on the 50-task setup, while the short-turn latency measurements use a specialised accelerator. These are author-reported tests under specific conditions.",
+        "Applications must also verify that an action has succeeded, allow adequate time for screen transitions, stop when necessary and avoid making uncontrolled repeated actions. A demonstration of rapid clicks should not be mistaken for a reliable, general-purpose autonomous desktop assistant."
+      ],
+      "sources": [
+        [
+          "Research methodology and results",
+          "https://cmu-l3.github.io/blog/2026/flashcua/"
+        ]
+      ]
+    },
+    {
+      "id": "editable-world",
+      "desk": "Future",
+      "kind": "Analysis · 3D workflows",
+      "date": "26 Dec 2026",
+      "title": "The world behind the film",
+      "dek": "Generating footage and creating the editable world underneath it are not the same task.",
+      "body": [
+        "Systems that construct scene geometry and code can offer a more useful intermediate result than a finished image. Changing an object, material, camera angle or animation is easier when these elements remain individually editable.",
+        "For realistic digital environments, coding agents may assist with scene composition, street furniture, camera paths and procedural components. They do not establish real-world accuracy by themselves. Road geometry, landmark dimensions and interiors still require suitable references.",
+        "No additional new World Labs, AR/VR or robotics announcement is asserted in this edition. The distinction between an attractive demonstration and a verified, reusable artifact remains the important one."
+      ],
+      "sources": [
+        [
+          "Nano Code2Video source and rendering examples",
+          "https://github.com/NVlabs/nanolize"
+        ]
+      ]
+    },
+    {
+      "id": "news-wire",
+      "desk": "AI Desk",
+      "kind": "News Wire · status check",
+      "date": "26 Dec 2026",
+      "title": "News Wire: what moved, what did not",
+      "dek": "A quick status desk for verified developments and older context.",
+      "body": [
+        "Ling-3.3-flash: the dated developer repository verifies the Christmas Day release. NVIDIA Nano Code2Video: confirmed project, with new reporting on its cost and editability. FlashCUA: useful earlier research, dated 22 December.",
+        "Reports of future model launches remain unconfirmed unless there is a corresponding first-party announcement. No fresh UK-specific subscription price change is asserted. News reported after this edition’s morning cutoff is not treated as part of its fresh reporting.",
+        "Original editorial analysis and developer-reported measurements are identified separately throughout the edition."
+      ],
+      "sources": [
+        [
+          "Ling release history",
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main"
+        ],
+        [
+          "NVIDIA project",
+          "https://github.com/NVlabs/nanolize"
+        ],
+        [
+          "FlashCUA research",
+          "https://cmu-l3.github.io/blog/2026/flashcua/"
+        ]
+      ]
+    },
+    {
+      "id": "miniature-street-lab",
+      "desk": "The Lab",
+      "kind": "Original experiment · 30–45 minutes",
+      "date": "26 Dec 2026",
+      "title": "Build a world, not a screenshot",
+      "dek": "Test whether coding assistants can produce genuinely editable 3D assets.",
+      "body": [
+        "The miniature street challenge: create a Blender Python script for a 30-metre urban street containing two buildings, pavement, streetlights, trees and a parked scooter. Keep each object separately editable; use named collections, plausible dimensions, materials, daylight lighting and an animated camera travelling along the street. Save the result as a .blend file and render one preview frame. A generated image is not an acceptable substitute.",
+        "Run the same brief using the coding assistants available to you. If the assistant cannot execute Blender directly, save the script and run it in a controlled Blender environment. Keep the brief, model versions and execution environment fixed.",
+        "Score eight criteria: script execution, editable objects, named collections, plausible dimensions, materials, lighting, animated camera and an actual saved .blend with preview. Award one point per verified result, and document errors and any manual repairs. This is a proposed comparison: no provider has been awarded a score without executing its output."
+      ],
+      "sources": [
+        [
+          "Blender project workflow context",
+          "https://github.com/NVlabs/nanolize"
+        ]
+      ]
+    },
+    {
+      "id": "measure-latency",
+      "desk": "Personal Edge",
+      "kind": "Practical career guidance",
+      "date": "26 Dec 2026",
+      "title": "Stop measuring AI speed incorrectly",
+      "dek": "For engineering work, end-to-end latency matters more than token speed.",
+      "body": [
+        "Time to first token describes how long an output takes to begin; tokens per second describe generation throughput. End-to-end latency measures the delay until the useful result arrives, and P95 latency describes the response time at the 95th percentile. Task success and cost per successful result measure something different again.",
+        "A useful portfolio experiment would instrument an inference API, simulate concurrent traffic and compare those measurements under several workloads. Include latency in feature retrieval, queues, networking and post-processing, and measure the complete path through the service instead of benchmarking just the model.",
+        "Interview question: a model makes a prediction in 20 milliseconds but a user receives an alert after two seconds. How would you identify the bottleneck? A strong response discusses tracing, queue delays, network overhead, feature retrieval, concurrency, correctness and latency percentiles."
+      ],
+      "sources": [
+        [
+          "FlashCUA case study on end-to-end latency",
+          "https://cmu-l3.github.io/blog/2026/flashcua/"
+        ]
+      ]
+    }
+  ],
+  "script": "Good morning. It’s Saturday, the twenty-sixth of December, and this is The Daily Brief. Intelligence without the nonsense.\n\nOur main story comes from NVIDIA, where researchers have demonstrated an alternative approach to AI filmmaking. Rather than asking a generator for thousands of individual frames, coding agents construct the three-dimensional environment behind the film. The result has editable geometry, cameras, materials and physical simulations. It can be modified after generation, an important difference for filmmakers. The economics remain sobering. In the forty-second rally demonstration, NVIDIA reports more than six billion tokens, four thousand five hundred and eighteen dollars in model spending, and more than seven hundred and thirty allocated GPU hours. GPU charges were additional. The researchers also report that their token-efficient approach cut model expenditure and reduced code size across comparisons. These figures are from the developers, not an independently reproduced experiment.\n\nMoving to Model Watch, Ant Group’s inclusionAI released Ling-3.3-flash on Christmas Day. Its mixture-of-experts design supports text, images and video with a context window of a million tokens. The developer reports substantial improvements over its predecessor on several benchmarks. The weights are available under the MIT licence. But do not confuse the twenty-five billion active parameters with the memory needed for the entire five-hundred-and-sixty-billion-parameter model. Its reported hallucination rate is still meaningful, despite the improvement, and the documented deployment configurations remain substantial multi-GPU undertakings.\n\nOur Feature Watch desk has also identified an interesting earlier research release from Carnegie Mellon University. FlashCUA uses existing vision-language models to operate a computer in real time. Researchers report around a hundred milliseconds from screen capture to action on specialised NVIDIA hardware. That performance depends on systems engineering: representation, compute, networking and scheduling all matter. Fast reactions do not ensure correct task completion, and the headline measurement is not a promise that an ordinary laptop can reproduce it.\n\nToday’s practical experiment is a small street scene in Blender. Ask coding assistants to create a street with buildings, streetlights and an animated camera. The important test is whether you obtain an editable Blender file with separate objects and a runnable script. Use identical prompts and measure actual execution, not image quality alone. If you receive only a picture of a street, the experiment has failed.\n\nFinally, for aspiring machine learning engineers, study end-to-end latency. Model generation speed is only one part of the story. Networking, queues, feature retrieval and application logic contribute to how long a user waits. Measure them independently, and distinguish responsiveness from task success.\n\nThat’s your Boxing Day briefing. Enjoy the rest of your Christmas break, and remember that curiosity is compulsory. Hype is optional.",
+  "audio": null
+}
