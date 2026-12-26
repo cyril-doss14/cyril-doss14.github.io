@@ -13,3 +13,20 @@ html{scroll-padding-top:12px}a:focus-visible,summary:focus-visible,input:focus-v
 @media(max-width:360px){.header-actions button{padding:7px}.eyebrow{flex-wrap:wrap}.editionline{gap:12px}.audio{grid-template-columns:1fr}.cover{width:70px}.reader .dek{font-size:19px}}
 
 .reading-progress{font:12px/1.4 Arial,sans-serif;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);border-bottom:1px solid var(--line);padding:0 0 12px;margin:-8px 0 20px}.reading-progress:empty{display:none}.reading-progress strong{color:var(--accent)}.reading-progress a{color:var(--accent);font-weight:600;white-space:nowrap;display:inline-flex;min-height:44px;align-items:center}.mark-read{margin-left:8px;min-height:44px}.mark-read[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}@media(max-width:360px){.reading-progress{flex-wrap:wrap}.mark-read{margin-left:4px}}
+
+/* Responsive sections directory: full labels, no clipped category ribbon. */
+.mobile-sections{display:none}
+@media(max-width:900px){
+  .desktop-sections{display:none}
+  .mobile-sections{display:block;border-bottom:1px solid var(--ink)}
+  .mobile-sections summary{display:flex;gap:10px;align-items:center;min-height:48px;padding:10px 0;list-style:none;font:600 13px/1.25 Arial,sans-serif}
+  .mobile-sections summary::-webkit-details-marker{display:none}
+  .mobile-sections summary::after{content:"";width:8px;height:8px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg);margin:0 5px 4px 3px;flex-shrink:0}
+  .mobile-sections[open] summary::after{transform:rotate(225deg);margin-bottom:0}
+  .mobile-sections-label{font-weight:700;letter-spacing:.075em;text-transform:uppercase;color:var(--accent)}
+  .mobile-sections-hint{font-weight:400;color:var(--muted);font-size:12px;margin-left:auto}
+  .mobile-sections-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;padding:0 0 9px;border-top:1px solid var(--line)}
+  .mobile-sections-links a{display:flex;align-items:center;min-width:0;min-height:44px;border-bottom:1px solid var(--line);padding:8px 0;font:600 13px/1.35 Arial,sans-serif;overflow-wrap:anywhere}
+  .mobile-sections-links a:last-child{border-bottom:0}
+  .mobile-sections-links a:focus-visible{outline-offset:0}
+}

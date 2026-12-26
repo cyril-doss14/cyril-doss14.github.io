@@ -1,4 +1,4 @@
-const CACHE='tdb-v9';
+const CACHE='tdb-v10';
 const base=()=>new URL(self.registration.scope);
 const url=path=>new URL(path,base()).href;
 const shellPaths=['index.html','reader.html','style.css?v=9','app.js?v=9'];

@@ -127,7 +127,12 @@ function refresh({manual=false}={}){
  refreshControl(true);checking=refreshEdition().finally(()=>{checking=null;refreshControl(false)});return checking;
 }
 const foreground=()=>{if(document.visibilityState==='visible'){if(!isReader&&currentEdition)editionProgress(currentEdition);updateWorker();refresh()}};
-setupReturnNavigation();if($('#refresh'))$('#refresh').addEventListener('click',()=>refresh({manual:true}));
+setupReturnNavigation();
+const mobileSections=$('#mobile-sections');if(mobileSections)mobileSections.addEventListener('click',event=>{
+ const a=event.target.closest?.('a[href^="#"]');if(!a||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ const target=document.getElementById(a.getAttribute('href').slice(1));if(!target)return;
+ mobileSections.open=false;target.tabIndex=-1;setTimeout(()=>target.focus({preventScroll:true}),0);
+});if($('#refresh'))$('#refresh').addEventListener('click',()=>refresh({manual:true}));
 refresh();document.addEventListener('visibilitychange',foreground);window.addEventListener('pageshow',e=>{if(e.persisted)foreground()});
 window.addEventListener('focus',()=>{if(document.visibilityState==='visible'&&Date.now()-lastCheck>3000)foreground()});window.addEventListener('online',foreground);
 // iOS standalone apps may be suspended without a normal navigation; a foreground
