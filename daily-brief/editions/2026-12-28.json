@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-28",
+  "label": "Monday, 28 December 2026",
+  "number": "004",
+  "cutoff": "08:46 GMT · morning edition; source checks completed later",
+  "articles": [
+    {
+      "id": "gemini-safeguards",
+      "desk": "AI Desk",
+      "kind": "The Big Story · official rollout",
+      "date": "27 Dec 2026",
+      "title": "When AI becomes too good at breaking things",
+      "dek": "Google DeepMind introduces safeguards against misuse of cryptographic reasoning in Gemini Carbon and Neon.",
+      "body": [
+        "Cryptography protects much of daily digital life, from software updates to financial transactions. As AI reasoning advances, the ability to use it in cryptographic research creates new policy and engineering trade-offs. DeepMind announced on 27 December that it is beginning to deploy specific safeguards on its two current Gemini models, Carbon and Neon.",
+        "The company says that defensive security, post-quantum migration, education and work on mathematical proofs remain supported. The new restrictions concern attempts to weaken widely used cryptography. This is a rollout, not confirmation of availability on every product or account. DeepMind acknowledges that legitimate queries may sometimes be refused.",
+        "The broader issue for developers is that a model's behaviour can change while the product name stays the same. Test the workflows that matter in your application, not merely the model identifier. That matters as much for ordinary reliability as for high-risk applications."
+      ],
+      "sources": [
+        [
+          "Google DeepMind — 27 December announcement",
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        ]
+      ]
+    },
+    {
+      "id": "hbm4e-production",
+      "desk": "Technology",
+      "kind": "Manufacturer announcement",
+      "date": "27 Dec 2026",
+      "title": "The memory race accelerates",
+      "dek": "SK hynix starts early production of eight-layer next-generation AI memory.",
+      "body": [
+        "SK hynix says its 8-layer HBM4E is entering mass production. Stacking memory chips lets AI accelerators move more information between memory and compute. The company reports 32 GB per stack, data-transfer speeds above 16 Gbps per pin and more than 20% improvement in power efficiency compared with HBM4.",
+        "The numbers are the supplier's claims, not independent system benchmarks. Early manufacturing supplies production-grade parts for customer qualification and integration; it does not mean finished consumer hardware is available immediately.",
+        "Compute alone is not the defining limit of large neural networks. Memory architecture, energy, and the amount of data moved per token can matter at least as much. Faster arithmetic is rather less useful when the processor is waiting for its next instruction's data."
+      ],
+      "sources": [
+        [
+          "SK hynix — HBM4E announcement",
+          "https://news.skhynix.com/en/mass-production-hbm4e/"
+        ]
+      ]
+    },
+    {
+      "id": "papercut-security",
+      "desk": "AI Desk",
+      "kind": "Security advisory · planned update",
+      "date": "24 Dec 2026 · scheduled 28 Dec",
+      "title": "The patch arriving tonight",
+      "dek": "PaperCut warns of targeted attacks on exposed NG/MF servers and plans security releases at 23:00 GMT.",
+      "body": [
+        "PaperCut has scheduled security releases of NG/MF 26.0.8 and 25.0.15 for 23:00 UTC on 28 December (10:00 on Tuesday in eastern Australia). It reports targeted exploitation of internet-accessible servers and recommends preparing maintenance, checking for compromise and restricting external exposure before the update.",
+        "The company's notice credits Anthropic security researchers and other specialists with identifying and reporting vulnerabilities in controlled environments. It is an example of AI supporting defensive work and the importance of responsible disclosure. The fixes are scheduled, not confirmed installed or released, at this edition's cutoff."
+      ],
+      "sources": [
+        [
+          "PaperCut — advance security notice",
+          "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        ]
+      ]
+    },
+    {
+      "id": "december-model-watch",
+      "desk": "Model Watch",
+      "kind": "Developer release notes · change watch",
+      "date": "14–27 Dec 2026",
+      "title": "Not every update needs a new model",
+      "dek": "Gemini's policy rollout and the earlier DeepSeek Flash revision illustrate why model version tracking matters.",
+      "body": [
+        "DeepSeek's 14 December changelog identifies DeepSeek-V4.1-Flash-1214 as a replacement for the October Flash revision. The existing deepseek-flash API identifier and stated pricing remain unchanged. The developer reports Terminal Bench 4.1 at 61.1, using its stated evaluation conditions, with improved computer-use and parallel tool calling; independent reproduction was not established.",
+        "The 25 December Search API change is a separate service feature, not a new checkpoint. The 27 December Gemini change concerns deployment safeguards, not a published performance upgrade.",
+        "No additional frontier checkpoint or UK subscription-price change was established in the original morning research for OpenAI, Anthropic, Microsoft, Meta, xAI, Z.ai, Qwen, Mistral, Tencent, Moonshot, MiniMax, NVIDIA, Apple or World Labs. This is not an exhaustive provider audit or evidence that every release channel is quiet."
+      ],
+      "sources": [
+        [
+          "DeepSeek — developer changelog",
+          "https://api-docs.deepseek.com/updates/"
+        ],
+        [
+          "Google DeepMind — 27 December announcement",
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        ]
+      ]
+    },
+    {
+      "id": "deepseek-image-search",
+      "desk": "Feature Watch",
+      "kind": "Official API feature · overlooked discovery",
+      "date": "25 Dec 2026",
+      "title": "Search for pictures with pictures",
+      "dek": "DeepSeek's developer Search API now retrieves visual references from text or other images.",
+      "body": [
+        "The Christmas Day changelog adds image retrieval to the Search API. It can retrieve images from text descriptions or an image reference, with optional text and region selection. This uses a search index, not image generation or 3D reconstruction.",
+        "Developers can use the documented POST endpoint at https://api.deepseek.com/v1/tools/search with an API key and either text_to_image or image_to_image mode. The guide specifies the request fields and structured images/text output; inspect the source URLs and relevance rather than treating the results as licensed assets. The published price is $0.75 per 1,000 successful direct Search API requests for either mode; account limits apply. UK account eligibility and a consumer-chat rollout were not independently checked.",
+        "Try a public-domain architectural reference, compare a text-only search with a whole-image search and region-focused retrieval, and record relevant results among the first five. Google Lens is a consumer alternative; OpenCLIP offers a local route for indexing your own collection. Neither is identical to the hosted API."
+      ],
+      "sources": [
+        [
+          "DeepSeek — developer changelog",
+          "https://api-docs.deepseek.com/updates/"
+        ],
+        [
+          "DeepSeek — Search API guide",
+          "https://api-docs.deepseek.com/guides/search/"
+        ],
+        [
+          "DeepSeek — current API prices",
+          "https://api-docs.deepseek.com/quick_start/pricing/"
+        ]
+      ]
+    },
+    {
+      "id": "math-proof-review",
+      "desk": "Science & Research",
+      "kind": "Preprint · unverified research claim",
+      "date": "25 Dec 2026 · follow-up",
+      "title": "A proof awaiting its verdict",
+      "dek": "OpenAI mathematical manuscripts make significant claims requiring external scrutiny.",
+      "body": [
+        "OpenAI's Christmas Day manuscript claims a proof of the leading-coefficient formula for elliptic curves over the rational numbers. Another preprint concerns the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields. The claims are available in the original repository, but neither has been established here as accepted by independent mathematical experts.",
+        "A machine-checked proof can offer strong evidence about individual deductions within a formal system. That does not eliminate the need to inspect whether the statement and assumptions accurately represent the intended mathematical problem. Scientific reporting must distinguish a new claim from a settled theorem.",
+        "These developments are about research verification, not a newly demonstrated general-purpose consumer model."
+      ],
+      "sources": [
+        [
+          "OpenAI — 25 December preprint",
+          "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+        ],
+        [
+          "OpenAI — abelian varieties preprint README",
+          "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md"
+        ]
+      ]
+    },
+    {
+      "id": "visual-reference-worlds",
+      "desk": "Future",
+      "kind": "Editorial analysis · application concept",
+      "date": "28 Dec 2026",
+      "title": "Visual search could help build better digital worlds",
+      "dek": "Retrieval can accelerate finding references without claiming to generate an interactive environment.",
+      "body": [
+        "World-building involves gathering visual references, measuring a scene, creating geometry, applying materials and organising assets in a rendering engine. Search through reference photographs could help with one of those stages: finding visually similar windows, street furniture or materials.",
+        "The image-search API discussed today addresses retrieval, not automatic mesh reconstruction. Similarity is not proof of geographic or architectural accuracy, and search results are not necessarily free to reuse. Validate asset rights independently and keep approximate elements distinct from verified references.",
+        "No separate fresh robotics, World Labs or AR/VR launch was verified in the original morning research."
+      ],
+      "sources": [
+        [
+          "DeepSeek — Search API guide",
+          "https://api-docs.deepseek.com/guides/search/"
+        ]
+      ]
+    },
+    {
+      "id": "monday-wire",
+      "desk": "AI Desk",
+      "kind": "News Wire · verified digest",
+      "date": "28 Dec 2026",
+      "title": "The Monday wire",
+      "dek": "A quiet model-launch window, with meaningful infrastructure, safety and tool changes.",
+      "body": [
+        "27 December: Google DeepMind announces a Gemini safeguard rollout; SK hynix announces early mass production of HBM4E. 28 December: PaperCut security update is scheduled for 23:00 GMT.",
+        "25 December: DeepSeek adds visual retrieval to its developer Search API; OpenAI publishes mathematical preprints whose claims require independent assessment. The DeepSeek Flash checkpoint revision dates to 14 December.",
+        "The distinction between release, rollout, scheduled release, and earlier discovery matters. No new frontier-model release was independently established in the recovered morning edition."
+      ],
+      "sources": [
+        [
+          "Google DeepMind — 27 December announcement",
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        ],
+        [
+          "SK hynix — HBM4E announcement",
+          "https://news.skhynix.com/en/mass-production-hbm4e/"
+        ],
+        [
+          "PaperCut — advance security notice",
+          "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        ],
+        [
+          "DeepSeek — developer changelog",
+          "https://api-docs.deepseek.com/updates/"
+        ],
+        [
+          "OpenAI — 25 December preprint",
+          "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+        ]
+      ]
+    },
+    {
+      "id": "visual-search-lab",
+      "desk": "The Lab",
+      "kind": "Original experiment · 45–60 minutes",
+      "date": "28 Dec 2026",
+      "title": "Build your own visual search engine",
+      "dek": "A local, reproducible exercise in image retrieval with OpenCLIP.",
+      "body": [
+        "Use 100 images you own or that have a licence permitting your intended use. Build a local Python application with OpenCLIP, PyTorch and Streamlit. Generate normalised image embeddings and cache them; support both text queries and image queries with the same compatible checkpoint. Return the top five items and similarity values.",
+        "Build a small held-out query set with labels for relevant images before measuring retrieval. Track cold index time, cached query latency and precision at five. Compare against a simple filename or metadata baseline and record examples of failures. Avoid including the exact reference image itself in evaluation unless self-match is the intended task.",
+        "Document source data and licences, setup and reproducibility; run tests for empty input, missing file, no relevant images and mismatched embedding sizes. Do not claim that the proposed experiment has been implemented or benchmarked."
+      ],
+      "sources": [
+        [
+          "OpenCLIP — source and pretrained models",
+          "https://github.com/mlfoundations/open_clip"
+        ]
+      ]
+    },
+    {
+      "id": "retrieval-metrics",
+      "desk": "Personal Edge",
+      "kind": "Career skills · interview practice",
+      "date": "28 Dec 2026",
+      "title": "Learn retrieval metrics that employers actually care about",
+      "dek": "Turn an impressive-looking demo into evidence of measurable quality.",
+      "body": [
+        "Precision at K is the fraction of the first K retrieved items that are relevant; recall at K is the fraction of all relevant items retrieved in those first K. For a query where three of five returns are relevant out of six relevant items in the corpus, precision at five is 60% and recall at five is 50%.",
+        "Reciprocal rank is one divided by the position of the first relevant result (zero when no relevant result is returned). Mean reciprocal rank averages this over queries. These measures capture different user experiences and are useful in search, recommendations and retrieval-augmented generation.",
+        "Interview question: Your system returns visually similar images that never depict the requested object. How would you diagnose it? Discuss data and annotation quality, failure categories, embedding choice, metadata filters and reranking. Show measured changes on the same held-out queries rather than promising that a larger model will solve the problem."
+      ],
+      "sources": [
+        [
+          "OpenCLIP — source and pretrained models",
+          "https://github.com/mlfoundations/open_clip"
+        ]
+      ]
+    }
+  ],
+  "script": "Good morning. It's Monday, the twenty-eighth of December, and this is The Daily Brief. Intelligence without the nonsense.\n\nOur main story comes from Google DeepMind, which has begun introducing dedicated safeguards against the use of its latest Gemini models to undermine widely deployed cryptography.\n\nEncryption protects everything from private messages to financial transactions. As AI systems become better at mathematical reasoning, their potential usefulness in cryptographic research also increases. That creates difficult decisions about which capabilities should be made available and under what conditions.\n\nGoogle says its new safeguards will continue to permit legitimate defensive security work, educational cryptography and mathematical proof checking. Developers can also continue using Gemini to assist with migration towards post-quantum cryptographic systems.\n\nThe safeguards are rolling out, rather than confirmed universally available. Google acknowledges that legitimate requests may occasionally be refused incorrectly.\n\nThe broader lesson for developers is that an AI model's behaviour can change without its name changing. Applications should therefore be tested periodically rather than assuming that a successful evaluation remains valid indefinitely.\n\nMoving to technology, South Korean memory manufacturer SK hynix has announced that production of its next-generation HBM4E memory has begun.\n\nThe company reports data-transfer speeds exceeding sixteen gigabits per second per pin and an improvement in power efficiency of more than twenty per cent over the previous generation.\n\nMemory bandwidth matters because powerful AI accelerators need to move enormous quantities of data. Improving computational performance alone is insufficient if the processor spends too much time waiting for information.\n\nEarly production does not necessarily mean immediate availability in finished products. Customer qualification and integration remain important steps.\n\nMeanwhile, administrators using PaperCut's print-management software should be aware of a security update scheduled for eleven o'clock tonight, British time. The company has reported targeted attacks against internet-accessible servers and recommends restricting their exposure until the fixes are available.\n\nPaperCut credits Anthropic's security researchers and other external specialists with supporting its investigation. This is a useful illustration of AI's increasingly important role in defensive cybersecurity.\n\nOur Feature Watch desk has identified an overlooked DeepSeek capability released on Christmas Day. Its developer Search API can now retrieve images using text descriptions, reference images and selected regions within those images.\n\nThis is particularly interesting for research, visual reference collection and digital-world construction. A developer could potentially search for architectural components resembling a particular object in a photograph.\n\nHowever, retrieving a picture of a building is not the same as reconstructing that building in three dimensions. The geometry, materials and physical dimensions still require a separate workflow.\n\nIn science, OpenAI's mathematical manuscripts concerning the Birch and Swinnerton-Dyer conjecture continue to attract attention. The original manuscripts contain substantial claims, but those claims should not be treated as established mathematical breakthroughs before independent scrutiny.\n\nToday's practical experiment is to build a small visual search engine using OpenCLIP. Index a collection of images, convert them into numerical embeddings and compare their similarity with text or image queries.\n\nFor machine learning engineers, this provides experience with multimodal systems, vector retrieval, caching and performance evaluation. Measure precision, recall and query latency. The important question is not whether the demonstration looks impressive, but whether it reliably retrieves the information requested.\n\nThat's your Monday morning briefing. Enjoy the bank holiday, and remember that curiosity is compulsory. Hype is optional.",
+  "audio": null
+}

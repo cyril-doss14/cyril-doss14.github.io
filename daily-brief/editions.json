@@ -1,6 +1,11 @@
 {
-  "latest": "2026-12-27",
+  "latest": "2026-12-28",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "label": "Monday, 28 December 2026",
+      "number": "004"
+    },
     {
       "date": "2026-12-27",
       "label": "Sunday, 27 December 2026",
