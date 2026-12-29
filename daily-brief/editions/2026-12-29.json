@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-29",
+  "label": "Tuesday, 29 December 2026",
+  "number": "005",
+  "cutoff": "08:16 GMT · morning edition; primary-source recovery checks completed later",
+  "articles": [
+    {
+      "id": "aws-managed-codex",
+      "desk": "AI Desk",
+      "kind": "The Big Story · official preview",
+      "date": "28 Dec 2026",
+      "title": "Amazon takes the wheel of OpenAI’s agents",
+      "dek": "AWS documents managed Codex infrastructure for persistent, long-running applications.",
+      "body": [
+        "Amazon Web Services has introduced Amazon Bedrock Managed Agents for OpenAI in preview. The service operates the Codex agent loop and session state on Bedrock while optional commands and tools execute in an environment controlled by the developer. It can maintain a session over multiple interactions, delegate independent work and accept corrections while tasks are running.",
+        "An AWS example follows an invoice discrepancy through a corrected document in the same session. Developers can define an agent with reusable instructions, tools and permissions, then create a session. The service uses AWS role-based request signing rather than an OpenAI API key. This is managed infrastructure, not a newly released GPT checkpoint.",
+        "The official region list includes Mumbai, Virginia, Ohio and Oregon, but not London. Normal model and resource charges still apply. AWS also documents a comparable Claude Managed Agents preview, whose region list includes London. Persistent state is useful; it does not establish that an agent's decisions are correct."
+      ],
+      "sources": [
+        [
+          "AWS announcement",
+          "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        ],
+        [
+          "OpenAI managed agents documentation",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+        ],
+        [
+          "Claude managed agents documentation",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html"
+        ]
+      ]
+    },
+    {
+      "id": "hunyuan-physical",
+      "desk": "Future",
+      "kind": "Research-stage announcement",
+      "date": "27–28 Dec 2026",
+      "title": "Tencent sends the coding agent into the physical world",
+      "dek": "Hypa explores extending agent frameworks to robotic environments.",
+      "body": [
+        "Tencent Hunyuan's research register lists Hypa, dated 27 December, and describes a simplified tool interface and synthetic simulation environments for scaling agents from digital tasks towards physical ones. The development was covered in the original 28 December announcement reporting.",
+        "The proposed architectural idea is to use a general-purpose agent that can observe the robot and scene, request actions and inspect the resulting state. Simulation results are developer-reported and have not been independently reproduced. A public downloadable implementation and exact benchmark figures were not verified during this recovery, so they are not presented as established facts.",
+        "For developers, the interesting question is whether a reusable harness can coordinate specialised systems without confusing planning success with physical execution reliability. A robot's surroundings cannot be treated as an ordinary file system."
+      ],
+      "sources": [
+        [
+          "Tencent Hunyuan research register",
+          "https://hunyuan.tencent.com/research/"
+        ]
+      ]
+    },
+    {
+      "id": "dm1-flash",
+      "desk": "Model Watch",
+      "kind": "Official model release",
+      "date": "28 Dec 2026",
+      "title": "Small models, increasingly specialised jobs",
+      "dek": "Dexmal releases the 5B DM1-Flash and documents two operating modes.",
+      "body": [
+        "Dexmal's official OpenDM repository lists its DM1-Flash release on 28 December, alongside native serving support in vLLM-Omni. The developer describes a five-billion-parameter robotics model that combines reasoning and manipulation, with a thinking mode and a lower-latency non-thinking mode. It is a robot policy rather than a general-purpose conversational assistant.",
+        "The team proposes shared action representations across robot configurations. This is an ambitious research direction, not a guarantee that every robot or task is supported. The release includes implementation and deployment guides; an appropriate simulated or supported robotic environment is required. UK hosted access and independently reproduced performance remain unverified.",
+        "The predecessor DM0.5 remains documented in the same project. Evaluate DM1-Flash against that earlier policy on matched environments and task definitions rather than treating a version increment as an automatic improvement."
+      ],
+      "sources": [
+        [
+          "OpenDM repository and release notes",
+          "https://github.com/dexmal/opendm"
+        ]
+      ]
+    },
+    {
+      "id": "kimi-flash-api",
+      "desk": "Model Watch",
+      "kind": "Developer API documentation · rollout watch",
+      "date": "28–29 Dec 2026",
+      "title": "Kimi Flash enters the developer conversation",
+      "dek": "Moonshot documents the K3.2 Flash API, with variable reasoning effort and long context.",
+      "body": [
+        "The official Kimi API guide now describes kimi-k3.2-flash, a faster-tier model for frequent tasks, with native image and video input, a context capacity of approximately one million tokens and five adjustable reasoning levels. It is intended to complement K3.1 Pro on codebase exploration, information extraction and parallel agent work.",
+        "Moonshot's Chinese-market documentation lists ¥2 per million standard input tokens, ¥8 per million output tokens and ¥0.04 per million cache-hit tokens. Cache writes are separate. Earlier reporting indicated a 28 December API rollout; the guide now includes a usable request example. Actual account eligibility, UK access, international prices and model-weight release have not been independently tested.",
+        "The guide warns against unnecessarily long responses, prolonged thinking at maximum effort and excessive file exploration. Test a small harmless task with an explicit length and directory boundary before using it for larger jobs."
+      ],
+      "sources": [
+        [
+          "Kimi Flash official quickstart",
+          "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart"
+        ],
+        [
+          "Kimi developer platform",
+          "https://platform.kimi.com/"
+        ]
+      ]
+    },
+    {
+      "id": "document-ocr",
+      "desk": "Feature Watch",
+      "kind": "Downloadable model · practical discovery",
+      "date": "Available by 29 Dec 2026",
+      "title": "The document reader that doesn’t need a giant model",
+      "dek": "Ant Digital Technologies publishes compact recognition weights for text, tables and equations.",
+      "body": [
+        "DT-OCR-1.0 is a 0.8-billion-parameter recognition model derived from Qwen3.5, released through inclusionAI with an Apache 2.0 model licence. The model can interpret cropped document elements. A companion page-layout system, PP-DocLayoutV4, is used for complete-page processing. The resulting Markdown, structured JSON, HTML tables and LaTeX can be reused rather than merely viewed.",
+        "The model card provides Transformers and vLLM examples, plus a linked full-page pipeline. It acknowledges possible reading-order errors, missed text and difficulties with tables crossing page boundaries. Vendor benchmarks are not independently reproduced here; the full technical report is pending.",
+        "Try it with a small synthetic table or formula first, compare every recognised cell with the known original, then test a complete page through the layout pipeline. Exporting a spreadsheet would require a separate conversion step. Native Apple Silicon performance and hosted UK availability are untested."
+      ],
+      "sources": [
+        [
+          "DT-OCR official model card",
+          "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+        ]
+      ]
+    },
+    {
+      "id": "agent-economics",
+      "desk": "Technology",
+      "kind": "Editorial analysis",
+      "date": "29 Dec 2026",
+      "title": "Measure the completed task, not the request",
+      "dek": "A low-priced agent can be expensive if it fails repeatedly.",
+      "body": [
+        "The robotics and managed-agent announcements highlight an enduring measurement problem. A system's cost per attempt is only one part of its economics. If success is inconsistent, the number of attempts required to complete a task matters too.",
+        "For an illustrative assessment, divide total attempt cost by verified successful tasks. For 100 attempts at £0.20 each and 80 successes, the cost per success is £0.25; if only 20 succeed it is £1.00. These are fictional figures, not vendor results. Include the expense of human checking and correcting failures, as well as infrastructure and retries.",
+        "The important metric should reflect the actual task outcome, not the number of actions, tokens or tool calls generated. A good evaluation also reports the harm and cost of incorrect success declarations."
+      ],
+      "sources": [
+        [
+          "AWS managed agents technical guide",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+        ]
+      ]
+    },
+    {
+      "id": "robot-transfer",
+      "desk": "Science & Research",
+      "kind": "Research perspective",
+      "date": "29 Dec 2026",
+      "title": "Can robots transfer knowledge between different bodies?",
+      "dek": "A shared action representation may help a policy adapt to different mechanical configurations.",
+      "body": [
+        "Dexmal's release highlights cross-embodiment generalisation: the problem of transferring a learned capability between robots whose joints, reach, sensors and grippers differ. Familiar tasks may become difficult when the same policy must act through different mechanics.",
+        "A useful scientific test would separate the environments used in development from a held-out set of robot configurations. Compare failure types as well as averages, and distinguish simulation from real-world operation. The published project describes its architecture and benchmark results; we have not reproduced the experiments.",
+        "The principle is familiar to machine learning engineers: good performance on the training distribution is not enough. A physical system adds another requirement: its proposed action must be feasible and safe for the actual hardware."
+      ],
+      "sources": [
+        [
+          "Dexmal OpenDM release and project documentation",
+          "https://github.com/dexmal/opendm"
+        ]
+      ]
+    },
+    {
+      "id": "tuesday-wire",
+      "desk": "AI Desk",
+      "kind": "News Wire · verification register",
+      "date": "29 Dec 2026",
+      "title": "The global provider register",
+      "dek": "A quiet checkpoint for confirmed model releases and reported features.",
+      "body": [
+        "Confirmed by first-party documentation in this edition: OpenAI's managed-agent infrastructure on AWS, Dexmal's robotics model, inclusionAI's compact OCR model and Moonshot's K3.2 Flash API guide. Tencent lists its Hypa research project; public code and independent benchmark reproduction have not been verified.",
+        "The original morning watch also noted reports about Sand.ai MAGI-2, inclusionAI Duo 1.2, Codex Cloud iOS previews and possible Grok 4.8 launch timing. We have not established the technical details or first-party release status sufficiently to report these as confirmed releases. A preview is not necessarily an exportable or installable app.",
+        "No other fresh checkpoint was independently established in the original targeted check for Anthropic, Google, Z.ai, Microsoft, Meta, xAI, DeepSeek, Qwen, Mistral, MiniMax, NVIDIA, Apple or World Labs. This is a partial monitoring register, not a complete changelog audit."
+      ],
+      "sources": [
+        [
+          "AWS managed agents",
+          "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        ],
+        [
+          "Dexmal OpenDM",
+          "https://github.com/dexmal/opendm"
+        ],
+        [
+          "Ant Digital Technologies model card",
+          "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+        ],
+        [
+          "Moonshot developer guide",
+          "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart"
+        ],
+        [
+          "Tencent research register",
+          "https://hunyuan.tencent.com/research/"
+        ]
+      ]
+    },
+    {
+      "id": "two-agent-lab",
+      "desk": "The Lab",
+      "kind": "Original experiment · 45–60 minutes",
+      "date": "29 Dec 2026",
+      "title": "Make two AI agents compete, properly",
+      "dek": "Use a held-out synthetic invoice dataset and independent test runner.",
+      "body": [
+        "Prepare a dozen fictional invoice images or structured fixtures, including totals, dates, line items, rounding errors and missing fields. Lock a held-out subset before the two coding agents start. Give them identical requirements, time and resource limits, and separate branches.",
+        "Ask each agent to implement a pipeline that validates and extracts information without inventing missing values. Test field-level accuracy, exact-document match, refusal on missing evidence, latency and repeatability. Have each review the other's code, then run the independent test runner.",
+        "Record the number of documents and failures, not just percentages. A cheaper or faster solution loses if it breaks the required correctness gate. Never merge based solely on the agents' own evaluations; preserve tested revisions and limitations."
+      ],
+      "sources": [
+        [
+          "DT-OCR examples for a possible recognition component",
+          "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+        ]
+      ]
+    },
+    {
+      "id": "supervise-agents",
+      "desk": "Personal Edge",
+      "kind": "Career skills · interview practice",
+      "date": "29 Dec 2026",
+      "title": "Become the engineer who can supervise autonomous AI",
+      "dek": "Demonstrate evaluation, orchestration and recovery instead of another chatbot demo.",
+      "body": [
+        "Persistent autonomous systems make experimental design, data validation, observability, access boundaries and regression testing valuable skills. Build a small multi-agent evaluation service where two implementations attempt the same synthetic task and an independent runner adjudicates the results.",
+        "Show model and code revisions, fixed test inputs, evaluation metrics, reproducible commands and limitations. Add an explicit failure pathway, so a failed requirement cannot silently become a successful submission. A strong portfolio item demonstrates what the tests establish rather than claiming production impact.",
+        "Interview question: Two agents agree a new model is better, but neither used a held-out dataset. Would you deploy? A strong answer is no: first test for leakage, shift, regressions and reproducibility, then compare with the previous model on a fixed evaluation set."
+      ],
+      "sources": [
+        [
+          "AWS managed agents architecture",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+        ]
+      ]
+    }
+  ],
+  "script": "Good morning. It's Tuesday, the twenty-ninth of December, and this is The Daily Brief. Intelligence without the nonsense.\n\nOur main story concerns Amazon Web Services and OpenAI. AWS has introduced a preview of managed agents on Bedrock, using the Codex framework. This addresses a practical problem for developers: building an assistant takes more than selecting a capable language model. Someone must keep its execution loop running, preserve its history, define permissions, manage recovery and ensure its tools operate inside the intended boundaries.\n\nThe AWS service takes responsibility for the agent loop and session state while leaving optional command execution in an environment controlled by its developer. The documentation shows how to update an agent while working, create durable sessions, give it reusable tools and delegate independent tasks. A representative example follows an invoice discrepancy: the agent checks the first document and later reviews a corrected invoice without starting the entire interaction again. That is the sort of modest, useful function that often matters far more than an elaborate demonstration.\n\nThere is a caveat for British developers. The published OpenAI preview region list names Mumbai, Virginia, Ohio and Oregon, but not London. The comparable Claude managed agent service lists London among its supported regions. That is a difference in this specific preview, not a general comparison of the underlying models. Check regional access, permissions and usage charges before choosing an environment. And remember that persistence is not reliability. The ability to remember a mistake for several hours does not make the mistake any less wrong.\n\nMoving to robotics, Tencent Hunyuan's research register identifies Hypa, an attempt to take ideas developed for digital agents towards the physical world. The project describes simplified tool interfaces and simulated environments. A system might observe the state of a robot, propose an action, inspect the result and decide whether it needs to recover. That resembles the iterative loop in a coding assistant. However, the consequences are different: moving a physical object is not equivalent to editing a line of code. We have not verified the availability of a downloadable implementation or independently reproduced the reported benchmarks. Treat this as a research direction rather than a finished product.\n\nDexmal has meanwhile announced DM1 Flash, a five-billion-parameter foundation model for robotic manipulation. Its official repository confirms the December twenty-eighth release and integration with vLLM Omni. One model can use a more deliberate thinking mode or a lower-latency action generation mode. The developer describes capabilities including interpreting text within a scene, following several steps and using feedback to correct mistakes. The challenge is transferring these capabilities between robots with different arms, grippers, cameras and physical constraints.\n\nThat is an interesting test of generalisation. If a machine learned a task in one environment, can it execute the same task in another? For a fair demonstration, train and test on different configurations, separate physical results from simulation, and record failure types rather than treating every average score as a verdict. Its technical guides are public; we have not reproduced the experiments or verified a hosted British endpoint.\n\nOur Feature Watch desk has found something more immediately accessible: DT OCR one point zero, a compact document recognition model from Ant Digital Technologies. The model is based on Qwen three point five and contains roughly eight hundred million parameters. The published model weights carry the Apache two point zero licence. It recognises individual text regions, formulas and tables. A separate companion layout detector helps process full pages, and the combined pipeline creates reusable structured outputs, such as Markdown, JSON, HTML tables and LaTeX.\n\nThis distinction matters. Getting a screenshot of a table is one thing; extracting the values into a machine-readable table is another. The latter can feed a searchable knowledge base, a data quality check or a spreadsheet conversion process. But do not assume that the file is already a native Excel spreadsheet or that every recognised value is correct. The developers acknowledge limitations in recognition, reading order and multi-page tables. We have not tested performance on Apple Silicon.\n\nA useful first experiment is to create a small synthetic invoice with a known set of line items. Run recognition on the cropped table, then on the full page using the layout pipeline. Compare all extracted quantities and totals against the known original. Track missing cells, wrong decimal points and failures to parse. A misplaced decimal mark in a financial document matters more than a misspelt word in a paragraph. If possible, make the extraction output include enough evidence to let a human check the values.\n\nMoonshot has also documented its Kimi K three point two Flash developer API. The official guide describes a million-token context, support for images and video, and five reasoning-effort settings. The Chinese-market list price is two yuan per million standard input tokens and eight yuan per million output tokens, with separate cache charges and discounts. Reports indicated a rollout on December twenty-eighth; the current guide includes request examples, but we have not tested account access from Britain or independently measured latency. The company positions Flash as a faster, everyday complement to the more capable Pro tier. Its own warnings are worth reading: maximum reasoning can lead to prolonged thinking, and agent workflows need explicit scope limits.\n\nOn the wire, reports of additional video models, interactive character checkpoints, possible Grok release timing and Codex Cloud iPhone previews remain on the verification desk. We have not confirmed every release detail from first-party documentation. An interactive preview, for example, is not automatically an exportable Xcode project or an installable iPhone app. It is worth maintaining that distinction even when the demonstration looks impressive.\n\nToday's technology lesson is to measure the cost of completed work. Imagine one hundred attempts at twenty pence each. At eighty verified successes, the cost of each success is twenty-five pence. At twenty successes, the cost reaches one pound. These fictional figures illustrate why the unit price alone can be misleading. Include the human time spent checking the results, the cost of a retry and the consequence of a bad output. The cheapest individual request may not be the cheapest way to solve the problem.\n\nToday's Lab puts that thinking into practice. Give two coding agents the same synthetic invoice-extraction task. Use identical resource limits, separate branches and a test set locked before either agent starts. Require each agent to report its method and limitations. Ask each to review the other's approach, then run independent tests. Check extraction accuracy, missing-field handling, latency and reproducibility. Never allow an agent's claim that its own implementation is correct to substitute for a test.\n\nThis is also our career lesson. The ability to supervise autonomous systems is becoming a meaningful engineering skill. A portfolio project that demonstrates controlled evaluation, observable failure states, checkpoints and regression tests is stronger than a generic chatbot wrapper. If two agents agree that their new model is better but neither has evaluated it on held-out data, do not deploy it. First check the evaluation boundaries, reproduce the metrics and compare the result against the earlier version under identical conditions.\n\nWe will keep watching the announcements, but the guiding principle remains straightforward. Build systems that finish useful work, then prove they did it correctly. Curiosity is compulsory. Hype is optional. That's your Tuesday morning briefing.",
+  "audio": null
+}
