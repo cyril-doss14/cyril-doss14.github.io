@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-30",
+  "label": "Wednesday, 30 December 2026",
+  "number": "006",
+  "cutoff": "08:45 GMT · morning edition; primary-source recovery checks completed later",
+  "articles": [
+    {
+      "id": "gemini-security",
+      "desk": "AI Desk",
+      "kind": "The Big Story · cybersecurity · official disclosure",
+      "date": "24–25 Dec 2026 · disclosed 29 Dec",
+      "title": "Google confirms theft of Gemini model code",
+      "dek": "Google says an intruder copied code linked to two models in a standalone cloud testing environment; what was taken remains only partly known.",
+      "body": [
+        "Google's December 29 statement confirms a Christmas Eve and Christmas Day intrusion involving versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The company says it has blocked unauthorised access and is investigating with law enforcement. Reuters also reported the incident.",
+        "Google reports no evidence of manipulation of the models, access to customer, user or training data, insider involvement or access to unreleased next-generation models. It has not disclosed the identity of the attacker or established that trained weights were copied. Neither the absence of reported evidence nor the narrower confirmed theft proves all other assets were unaffected.",
+        "Source code describes software, whereas trained model weights contain the parameters acquired during training. Deployment infrastructure is another asset again. Theft of unspecified code does not establish that the attacker can recreate a complete frontier model. A separate Mistral incident was reported; a connection has not been established.",
+        "Editorial analysis: AI laboratories increasingly hold valuable assets that can be copied instead of physically stolen. Protecting the development pipeline is becoming as important as protecting the finished model.",
+        "Primary-source recovery: the original morning edition relied on attributed reporting; Google's own statement was retrieved during archive preparation."
+      ],
+      "sources": [
+        [
+          "Google's original security disclosure",
+          "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        ],
+        [
+          "Reuters reporting",
+          "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+        ]
+      ]
+    },
+    {
+      "id": "claude-privacy",
+      "desk": "AI Desk",
+      "kind": "Official clarification · consumer privacy",
+      "date": "15–27 Dec · clarification 29 Dec",
+      "title": "Claude's privacy experiment comes to an abrupt end",
+      "dek": "Anthropic ended its fraud-prevention experiment and says it is removing the inactive code and deleting collected data.",
+      "body": [
+        "The company says its fraud-prevention test applied to fewer than one tenth of users of specified consumer plans on Claude Desktop over December 15–27. Team and Enterprise, API accounts and terminal Claude Code were excluded. Related iOS and Android tests have also stopped.",
+        "Anthropic acknowledges the implementation was broader than necessary. It says the test did not read chats, document contents or keystrokes and could not control computers. Seeing an Umber Finch file does not by itself prove the test ran. Data deletion is underway, subject to required legal retention.",
+        "Users should update desktop and mobile apps when applicable. Anthropic says no separate deletion request is needed. Editorial analysis: fraud prevention is a legitimate goal, as is user transparency about device monitoring."
+      ],
+      "sources": [
+        [
+          "Anthropic's official explanation and FAQ",
+          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        ]
+      ]
+    },
+    {
+      "id": "codex-ios-preview",
+      "desk": "Feature Watch",
+      "kind": "Documented feature · developer announcement",
+      "date": "28 Dec 2026 · verification 30 Dec",
+      "title": "Build an iPhone app on your iPhone",
+      "dek": "Codex Cloud documents interactive iPhone and iPad app previews, not an established signed-binary or app-store export workflow.",
+      "body": [
+        "The developer-community announcement describes building an iOS application in a cloud environment, trying a live preview next to the coding conversation and iterating on the result. It identifies Plus, Pro and Business plans and desktop and mobile access. The preview does not require a locally configured Xcode installation.",
+        "Export to a standalone Xcode project, signed IPA output, App Store publishing and UK-specific availability were not separately established. A functioning web application or a static mock-up is not the same as a native mobile prototype.",
+        "Try it: choose Codex Cloud on desktop or mobile and describe a small iOS app. Interact with the preview, request a change and check that existing functions still work.",
+        "Today's test prompt: Build a native iPhone application for tracking job applications. Include a searchable list, application status filters, an add-application form, a statistics screen and persistent local storage. Use a clean ivory and burgundy interface. Provide an interactive preview, working navigation and sample data. Explain which source files were generated and whether the project can be exported to Xcode."
+      ],
+      "sources": [
+        [
+          "Original Codex developer announcement",
+          "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+        ]
+      ]
+    },
+    {
+      "id": "magi2-feature",
+      "desk": "Feature Watch",
+      "kind": "Documented downloadable generation model",
+      "date": "28–29 Dec 2026",
+      "title": "MAGI-2: generate sound and video together",
+      "dek": "Sand AI's model card describes joint audiovisual generation using text, a starting image or reference media.",
+      "body": [
+        "MAGI-2 generates audiovisual sequences from text, a first-frame image, or combinations of reference images, video and sound. The result is rendered media; it is not an editable scene graph, individual scene objects or an Unreal Engine level.",
+        "Reference weights and inference code are downloadable. The documented configuration is substantial; hosted access, UK pricing and individual usage limits were not independently tested. The licence places restrictions on commercial use.",
+        "Evaluate on a harmless short scene with a clear prompt and compare visual coherence and synchronisation. An impressive demonstration alone cannot establish independent quality across tasks."
+      ],
+      "sources": [
+        [
+          "Official model card",
+          "https://huggingface.co/sand-ai/MAGI-2"
+        ],
+        [
+          "Inference code",
+          "https://github.com/SandAI-org/MAGI-2"
+        ]
+      ]
+    },
+    {
+      "id": "magi2-model",
+      "desk": "Model Watch",
+      "kind": "Developer specifications · licence check",
+      "date": "28–29 Dec 2026",
+      "title": "MAGI-2: open weights, closed commercial doors",
+      "dek": "The full checkpoint is much larger than its preview, with commercial use subject to a separate licence.",
+      "body": [
+        "The developer describes 482 billion parameters in total, around 27 billion active per token, compared with 114 billion total and 6 billion active for the earlier Preview. Full model output is 540p or 720p; the preview used a two-stage pipeline. Parameter counts do not directly measure generation quality.",
+        "The core transformer download is approximately 965 GB. The reference GPU setup uses eight devices of around 240 GB memory each, or approximately 1.92 TB aggregate memory. A mixture-of-experts architecture activates only part of the model per processing step but still has significant storage requirements.",
+        "The full model has a custom community licence dated 29 December, rather than the Preview's Apache 2.0 licence. Commercial use requires written permission. Publicly downloadable weights should not be conflated with unrestricted open source. No independently reproduced benchmark or real-world running cost was established.",
+        "The reference configuration is not suited to a typical MacBook; a hosted service may be more practical, but access and prices should be checked before paying."
+      ],
+      "sources": [
+        [
+          "Full model card",
+          "https://huggingface.co/sand-ai/MAGI-2"
+        ],
+        [
+          "Previous checkpoint",
+          "https://huggingface.co/sand-ai/MAGI-2-preview"
+        ],
+        [
+          "Current licence",
+          "https://huggingface.co/sand-ai/MAGI-2/blob/main/LICENSE"
+        ]
+      ]
+    },
+    {
+      "id": "grok-beta",
+      "desk": "Model Watch",
+      "kind": "Rollout watch · secondary reporting",
+      "date": "29–30 Dec 2026",
+      "title": "Grok 4.8: the launch that hasn't happened",
+      "dek": "Restricted beta testing has been reported, but broad availability was not verified.",
+      "body": [
+        "The original edition noted reports that Grok 4.8 remained in restricted beta testing. Those reports are not an announcement of a public product. The developer documentation inspected in the recovery still describes Grok 4.7.",
+        "No independently verified public benchmark, 4.8 API identifier or commercial price was established in the morning research. Wait for first-party release and access details before relying on a new model."
+      ],
+      "sources": [
+        [
+          "Grok API documentation",
+          "https://docs.x.ai/"
+        ],
+        [
+          "Secondary report on restricted beta",
+          "https://grokmag.com/news/grok-4-8-private-beta/"
+        ]
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "desk": "Technology",
+      "kind": "Editorial analysis · calculated storage",
+      "date": "30 Dec 2026",
+      "title": "The hidden infrastructure behind AI's intelligence",
+      "dek": "Publicly downloadable software may still be practically inaccessible without expensive computation.",
+      "body": [
+        "The MAGI-2 release demonstrates the distance between obtaining a model and running it. The model card's listed components add to approximately 1,024.8 GB of storage, before runtime data or outputs. This is a calculation from developer component sizes, not an independent hardware test.",
+        "Quantisation and memory offloading may broaden access, subject to performance, quality and operational trade-offs. AI accessibility depends on more than a published download link."
+      ],
+      "sources": [
+        [
+          "MAGI-2 component sizes and inference notes",
+          "https://huggingface.co/sand-ai/MAGI-2"
+        ]
+      ]
+    },
+    {
+      "id": "turbulence",
+      "desk": "Science & Research",
+      "kind": "Secondary research coverage · deployment not verified",
+      "date": "30 Dec 2026",
+      "title": "Could artificial intelligence make flying less turbulent?",
+      "dek": "New reporting considers how improved airflow modelling could inform short-horizon turbulence prediction.",
+      "body": [
+        "The Guardian's science coverage explores the possibility of more accurate short-term turbulence prediction using AI and airflow modelling. A better estimate could potentially inform route planning. The original research paper and independent performance measurements were not retrieved.",
+        "A mathematical advance is not equivalent to a deployed aviation forecasting system. No operational validation, regulatory approval or widespread airline use is established by this edition."
+      ],
+      "sources": [
+        [
+          "Guardian science coverage",
+          "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes"
+        ]
+      ]
+    },
+    {
+      "id": "foundation-grants",
+      "desk": "Science & Research",
+      "kind": "Reported grant milestone · primary report recovered",
+      "date": "30 Dec 2026",
+      "title": "OpenAI's foundation reaches a funding milestone",
+      "dek": "The OpenAI Foundation's grant commitments exceeded $1 billion, not all necessarily disbursed.",
+      "body": [
+        "The Financial Times reports that the Foundation has reached more than 200 organisations in its first-year funding programme. OpenAI's own impact report, retrieved during recovery, states that it signed grant agreements exceeding $1 billion by December 2026.",
+        "The reporting describes healthcare, civil society, education and AI resilience, among other areas. Signed commitments can depend on milestones; they should not be presented as cash already disbursed."
+      ],
+      "sources": [
+        [
+          "Financial Times reporting",
+          "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+        ],
+        [
+          "OpenAI public-benefit impact report",
+          "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf#page=32"
+        ]
+      ]
+    },
+    {
+      "id": "robbyant-finance",
+      "desk": "Future",
+      "kind": "Secondary reporting · robotics financing",
+      "date": "29 Dec 2026",
+      "title": "China's robotics ambitions attract another substantial investment",
+      "dek": "RobbyAnt reportedly raised RMB 6 billion through a Series A round.",
+      "body": [
+        "Reuters reporting carried by CNA attributes the financing amount and participation by more than 20 investors to the company's statement. Capital is intended for embodied-AI foundation model development and commercial deployment. The corporate announcement itself was not retrieved, so the figures remain attributed to secondary reporting.",
+        "Embodied AI connects physical perception and movement with machine intelligence. An appropriate answer is not enough: the action must be feasible and reliable on actual hardware.",
+        "Spatial computing watch: no new World Labs release, downloadable world model or AR/VR capability was verified in the morning check. An audiovisual model is not an editable 3D world."
+      ],
+      "sources": [
+        [
+          "Reuters via CNA",
+          "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+        ]
+      ]
+    },
+    {
+      "id": "provider-register",
+      "desk": "AI Desk",
+      "kind": "Global AI register and News Wire · targeted check",
+      "date": "30 Dec 2026",
+      "title": "The global AI register",
+      "dek": "Security and application updates dominate; no comprehensive provider audit was completed.",
+      "body": [
+        "Confirmed first-party findings: Google's Gemini security disclosure; Anthropic's withdrawn device-fraud test; Codex Cloud iOS previews; and Sand AI's full MAGI-2 weights with commercial restrictions. Google's December AI review is retrospective, not evidence that all its listed models launched yesterday.",
+        "Secondary-source watch: RobbyAnt's reported financing and coverage of aviation research; the OpenAI Foundation grant milestone is now supported by its own impact report. Grok 4.8 public release remains unverified.",
+        "The targeted morning check did not establish fresh checkpoint or release updates for Z.ai GLM, Meta Llama, DeepSeek, Alibaba Qwen, Tencent Hunyuan, Moonshot Kimi, MiniMax, NVIDIA, Apple or World Labs. Microsoft predictions were commentary rather than a new release. Earlier Mistral security reporting was referenced.",
+        "This is a partial monitoring register, not an exhaustive first-party audit. No model contexts, prices or comparative benchmarks have been invented to fill quiet sections."
+      ],
+      "sources": [
+        [
+          "Google security disclosure",
+          "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        ],
+        [
+          "Anthropic clarification",
+          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        ],
+        [
+          "Codex developer announcement",
+          "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+        ],
+        [
+          "MAGI-2 model card",
+          "https://huggingface.co/sand-ai/MAGI-2"
+        ],
+        [
+          "Google's December AI review",
+          "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        ],
+        [
+          "Grok API documentation",
+          "https://docs.x.ai/"
+        ],
+        [
+          "OpenAI impact report",
+          "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf#page=32"
+        ]
+      ]
+    },
+    {
+      "id": "app-acceptance",
+      "desk": "The Lab",
+      "kind": "Original experiment · 30–45 minutes",
+      "date": "30 Dec 2026",
+      "title": "Can an AI-built application survive real testing?",
+      "dek": "Test the distinction between a beautiful preview and functioning software.",
+      "body": [
+        "Use the Codex iOS workflow or another coding environment capable of running the resulting app. Specify navigation, local data storage, search, filters and statistics using synthetic records.",
+        "Proposed acceptance tests: add a valid record, reject invalid input, search, filter, navigate between screens, restart and confirm data persists, verify statistics after new records, then inspect the source and attempt an independent rebuild. Record a pass or fail for each of the eight tests; do not award marks for appearance alone.",
+        "No experiment has been executed and no results are assumed."
+      ],
+      "sources": [
+        [
+          "Codex preview announcement",
+          "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+        ]
+      ]
+    },
+    {
+      "id": "secure-inference",
+      "desk": "Personal Edge",
+      "kind": "Career exercise · interview practice",
+      "date": "30 Dec 2026",
+      "title": "Learn the security skills AI engineers increasingly need",
+      "dek": "Model development is only one part of secure, reliable ML engineering.",
+      "body": [
+        "Today's Google and Anthropic stories demonstrate the importance of access management, data governance, reproducibility and security. Build a small inference service using FastAPI, Docker and a small classifier to demonstrate deployment skills.",
+        "Verify the model artefact, restrict access, avoid logging sensitive information and record the model version for each prediction. Add monitoring and a recoverable deployment process.",
+        "Interview question: How would you ensure the model running in production is the same model that passed validation and security checks? Discuss artefact versioning, hashes, controlled deployment pipelines, access management, monitoring and rollback."
+      ],
+      "sources": [
+        [
+          "Security disclosure",
+          "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        ],
+        [
+          "Anthropic clarification",
+          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        ]
+      ]
+    }
+  ],
+  "script": "Good morning. It's Wednesday, the thirtieth of December, and this is The Daily Brief. Intelligence without the nonsense.\n\nOur main story concerns Google, which has disclosed a security breach involving two of its Gemini artificial intelligence models.\n\nThe incident occurred on Christmas Eve and Christmas Day, when an attacker gained access to a cloud-based testing environment through a vulnerability associated with an employee credential.\n\nGoogle says code relating to Gemini 4 Hydrogen and Gemini 4 Carbon was copied. The company has subsequently blocked the unauthorised access and is investigating the incident.\n\nThere is, however, an important unanswered question. Google has not established publicly whether the stolen material included the trained model weights.\n\nThose weights contain the numerical parameters learned during training. They are distinct from ordinary software source code. Without knowing precisely what was taken, it is difficult to assess the implications of the theft.\n\nGoogle says it has found no evidence of model tampering or access to customer, user or training data.\n\nThe incident reinforces the growing importance of security within artificial intelligence development. AI laboratories are responsible for intellectual property that can potentially be copied in enormous quantities without the original material disappearing.\n\nMeanwhile, Anthropic is dealing with a rather different security-related controversy.\n\nThe company has withdrawn a fraud-prevention experiment associated with Claude Desktop after concerns emerged about the breadth of information it collected from users' computers.\n\nThe experiment operated between the fifteenth and twenty-seventh of December and affected fewer than ten per cent of accounts across specified consumer subscription plans.\n\nAnthropic says related experiments also existed within its iPhone and Android applications. These have been disabled, and future application updates will remove the associated code.\n\nThe company says the experiment did not read conversations or document contents and could not control users' computers. It is deleting the collected information, except where legal obligations require retention.\n\nFor users, the practical advice is straightforward: keep the application updated. Anthropic says no separate deletion request is necessary.\n\nThe broader issue concerns transparency. Fraud prevention is a legitimate reason to implement security checks, but users should understand what information an application collects and why it needs that information.\n\nMoving to more constructive developments, our Feature Watch desk has verified additional details about OpenAI's new iPhone application-development workflow.\n\nCodex Cloud now supports live interactive previews of iPhone and iPad applications.\n\nUsers can describe an application, interact with its preview and request modifications alongside their conversation with Codex.\n\nThe announcement identifies ChatGPT Plus, Pro and Business as supported subscription plans.\n\nThis is potentially useful for developers who want to experiment with native mobile application interfaces without configuring Xcode locally for every prototype.\n\nThere are still important limitations to establish. The announcement confirms the preview workflow, but we have not independently verified the complete export process, signed application binaries or App Store publishing.\n\nAn interactive preview is an important step beyond a static image. It is not necessarily a finished, distributable application.\n\nElsewhere, Sand AI has published the full weights of its MAGI-2 audiovisual generation model.\n\nThe model contains approximately four hundred and eighty-two billion parameters, with around twenty-seven billion active during individual processing steps.\n\nIt generates video and synchronised sound together, supporting text prompts, first-frame images and additional reference media.\n\nThe model's downloadable transformer alone occupies approximately nine hundred and sixty-five gigabytes. Its documented inference configuration requires eight GPUs, each with around two hundred and forty gigabytes of memory.\n\nThat is unlikely to fit comfortably alongside your browser tabs.\n\nThe release is significant for well-equipped research teams investigating audiovisual generation. However, the licence restricts commercial use without separate permission.\n\nThis is another reminder that publicly available model weights are not necessarily unrestricted open-source software.\n\nIn robotics, Chinese company Robbyant has reportedly raised six billion yuan to support embodied artificial intelligence research and commercial deployment.\n\nEmbodied intelligence connects AI systems with physical perception and action. The challenge is not simply producing an appropriate answer, but translating that intelligence into movements that are reliable, safe and mechanically possible.\n\nThe financing figures remain attributed to secondary reporting pending examination of the original announcement.\n\nIn science, new coverage explores how artificial intelligence and improved airflow modelling could eventually help predict turbulence more accurately.\n\nSuch research could have practical implications for aviation. Nevertheless, an experimental prediction method should not be confused with a validated operational system already being used by airlines.\n\nThe OpenAI Foundation has also reportedly surpassed its first-year target of committing one billion dollars in grants. The reported funding covers areas including medical research, education, employment and AI resilience.\n\nToday's practical experiment focuses on testing AI-generated applications.\n\nCreate a small application using Codex or another coding assistant. Give it a clear specification, including navigation, data storage, search and basic statistics.\n\nThen test the result independently.\n\nCheck whether the navigation actually works. Enter invalid information. Restart the application and determine whether its data survives. Add new records and verify that the statistics update correctly.\n\nFinally, inspect whether the source files can be accessed and whether the project can be rebuilt independently.\n\nFor aspiring machine learning engineers, this illustrates an increasingly valuable skill: evaluating the output of an autonomous system rather than accepting its claims at face value.\n\nToday's career exercise extends that principle into security. Build a small inference service that verifies its model artefacts, restricts access, avoids logging sensitive information and records the model version used for every prediction.\n\nA model that achieves impressive accuracy but cannot be deployed securely is not a complete engineering solution.\n\nAnd that is the wider theme of today's edition. Artificial intelligence is becoming more capable, more autonomous and more deeply integrated into everyday software. Its usefulness increasingly depends on whether those capabilities can be controlled, verified and trusted.\n\nThat's your Wednesday morning briefing. Curiosity is compulsory. Hype is optional.",
+  "audio": null
+}
