@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-31",
+  "label": "Thursday, 31 December 2026",
+  "number": "007",
+  "cutoff": "08:54 GMT · New Year's Eve edition; recovery source checks completed later",
+  "articles": [
+    {
+      "id": "qwen-image-35",
+      "desk": "AI Desk",
+      "kind": "The Big Story · official release",
+      "date": "30 Dec 2026 · earlier discovery",
+      "title": "Alibaba wants image editing to stop destroying the original image",
+      "dek": "Qwen-Image-3.5 brings unified generation and editing, visual references and transparency.",
+      "body": [
+        "Anyone who has attempted to refine an AI-generated image will recognise the problem. Ask the model to change a jacket, and it occasionally decides that the face, lighting and background could also benefit from renovation.",
+        "Alibaba's release documentation describes faster inference and improved visual consistency, supporting up to ten image references, masking and region-specific editing. Qwen's launch claims consistency through more than 100 rounds and direct RGBA output; that is a vendor claim, not an independent test.",
+        "Native transparency is useful for application interfaces, games, product photography and graphic design. Transparent raster files are not editable vectors, layered documents or 3D meshes.",
+        "The model was announced at 08:05 UTC on 30 December, just outside the strict morning 24-hour window; we include it as an earlier substantive release."
+      ],
+      "sources": [
+        [
+          "Alibaba Cloud release notes",
+          "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        ],
+        [
+          "Qwen launch",
+          "https://qwen.ai/blog?id=qwen-image-3.5"
+        ],
+        [
+          "Alibaba Cloud pricing",
+          "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+        ]
+      ]
+    },
+    {
+      "id": "qwen-register",
+      "desk": "Model Watch",
+      "kind": "Model register · official documentation",
+      "date": "30 Dec 2026",
+      "title": "Qwen-Image-3.5 — technical register",
+      "dek": "An image-generation and editing model with multi-reference input and separately billed image rates.",
+      "body": [
+        "API identifier qwen-image-3.5. Text and visual references are inputs; output is raster imagery. Alibaba reports faster inference than its predecessor, but the precise predecessor checkpoint and independent latency gain remain unestablished.",
+        "Listed international prices: input $0.008 per reference image; output $0.012 at 1K and $0.024 at 2K. Regional account eligibility and taxes are not independently confirmed. For an illustrative single 2K output with two billed reference inputs, the listed base rate would be $0.040.",
+        "Downloadable weights and independently reproduced benchmarks were not established. Check current API options before assuming transparency and editing modes can be combined."
+      ],
+      "sources": [
+        [
+          "Alibaba Cloud release notes",
+          "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        ],
+        [
+          "Alibaba Cloud pricing",
+          "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+        ],
+        [
+          "Qwen launch",
+          "https://qwen.ai/blog?id=qwen-image-3.5"
+        ]
+      ]
+    },
+    {
+      "id": "llada-air",
+      "desk": "Model Watch",
+      "kind": "Earlier discovery · developer benchmark",
+      "date": "Checkpoint predates this edition",
+      "title": "LLaDA3.0-Air-Preview — faster generation without a separate draft model",
+      "dek": "Self-speculative decoding drafts tokens in parallel and verifies them with autoregressive computation.",
+      "body": [
+        "InclusionAI's model card describes a vision-language mixture-of-experts model built on Ling-3.2-Air, 124 billion total and 5.5 billion active parameters.",
+        "Vendor-reported results: 3.27× general end-to-end speedup, 2.44× per model step on agentic tasks and 2.58× vision-language end-to-end speedup compared with autoregressive decoding on the same model. The developer reports AIME 2026 93.33, GPQA Diamond 86.11, OmniDocBench 1.5 90.82 and Terminal-Bench 2.1 73.03. Settings differ; these figures are not independent reproduction.",
+        "Faster output generation and reduced input token volume are distinct optimisation problems."
+      ],
+      "sources": [
+        [
+          "InclusionAI model card",
+          "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        ]
+      ]
+    },
+    {
+      "id": "anthropic-security",
+      "desk": "AI Desk",
+      "kind": "Attributed reporting · cybersecurity",
+      "date": "30 Dec 2026",
+      "title": "Anthropic discovers that security cannot wait until after the next launch",
+      "dek": "Reuters reports unsuccessful intrusion attempts and a renewed security priority.",
+      "body": [
+        "Reuters, citing a person familiar with the matter, reported that Anthropic detected and stopped attempts to access its systems, with no indication that anything was stolen. The company has not established a connection between the attackers involved in its incident and Google's disclosed breach.",
+        "The report attributes plans to move additional technical staff towards security to chief executive Dario Amodei. The absence of reported evidence is not proof of every system's condition.",
+        "Editorial analysis: there is little commercial advantage in developing proprietary models if someone else can quietly copy the results."
+      ],
+      "sources": [
+        [
+          "Reuters reporting",
+          "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        ],
+        [
+          "Reuters syndicated report",
+          "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-5107714"
+        ]
+      ]
+    },
+    {
+      "id": "seedworld",
+      "desk": "Future",
+      "kind": "Official announcement · earlier discovery",
+      "date": "29 Dec 2026",
+      "title": "ByteDance introduces worlds that follow instructions",
+      "dek": "SeedWorld 1.0 Preview explores programmable simulation with spatial, motion and event controls.",
+      "body": [
+        "SeedWorld's official announcement describes controllable scene layout, object trajectories, camera viewpoints and event logic, alongside audio and consistent novel viewpoints. ByteDance claims benchmark improvements and robotics results; independent reproduction was not established.",
+        "The preview is available to invited enterprise partners, with gradual expansion and waitlist. Public developer API, UK consumer access and exportable editable meshes or Unreal projects are unverified.",
+        "A controllable visual simulation is not automatically an editable 3D project. For robotics, filmmaking and interactive virtual environments, the approach is promising, but production-ready game-engine export is not demonstrated by this announcement."
+      ],
+      "sources": [
+        [
+          "ByteDance SeedWorld official announcement",
+          "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+        ]
+      ]
+    },
+    {
+      "id": "spannercg",
+      "desk": "Feature Watch",
+      "kind": "Earlier discovery · official developer report",
+      "date": "19 Dec 2026",
+      "title": "The token diet: make coding agents consume less context",
+      "dek": "SpannerCG is an open-source code-graph indexer and MCP integration for repository navigation.",
+      "body": [
+        "Google Cloud's internal evaluations on multi-file repositories report up to 50% fewer tokens and 65% fewer tool calls. These are maximum reported savings, not guarantees.",
+        "The agent can use targeted graph queries for symbols and dependencies rather than repeated whole-file searches. Google describes MCP integrations with Claude Code, Codex and Antigravity; code remains in the environment while graph metadata is stored in a private Spanner instance. Cloud database and inference costs still apply.",
+        "Try it on a test repository: measure cumulative input and output tokens, tool calls, elapsed time, task acceptance and regressions with and without graph integration. A failed task with a tiny token count is not an improvement.",
+        "A 50% reduction from 600,000 input tokens leaves 300,000. Much larger savings would require complementary approaches and independently demonstrated quality retention."
+      ],
+      "sources": [
+        [
+          "Google Cloud SpannerCG announcement",
+          "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        ]
+      ]
+    },
+    {
+      "id": "transparent-workflow",
+      "desk": "Feature Watch",
+      "kind": "Practical workflow · vendor capability",
+      "date": "30 Dec 2026",
+      "title": "Generate assets without background removal",
+      "dek": "Test whether transparent raster output really contains an alpha channel.",
+      "body": [
+        "Qwen-Image-3.5's launch reports native transparency. Try a non-sensitive original product illustration with a transparent background via the documented model/API; inspect the exported file to see whether it includes an actual alpha channel rather than a painted checkerboard.",
+        "Check the current API's available modes, image billing and regional access; this edition did not run a generation test. Individual objects, lighting and text are not automatically separately editable layers."
+      ],
+      "sources": [
+        [
+          "Qwen launch",
+          "https://qwen.ai/blog?id=qwen-image-3.5"
+        ],
+        [
+          "Alibaba Cloud release notes",
+          "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        ],
+        [
+          "Alibaba Cloud pricing",
+          "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+        ]
+      ]
+    },
+    {
+      "id": "uk-shopping-watch",
+      "desk": "Feature Watch",
+      "kind": "Secondary reporting · rollout not verified",
+      "date": "31 Dec 2026",
+      "title": "UK watch: persistent shopping assistants",
+      "dek": "Retail reporting describes expansion, though account-level availability is not established.",
+      "body": [
+        "Retail Technology Innovation Hub reports that OpenAI Dots are expanding in the UK following Meta's Muse launch. This issue did not establish a first-party universal rollout, supported merchants or purchasing permissions.",
+        "Persistent assistants may help with research and shopping-related tasks, but actual delegated purchase capability must be verified for the account and service."
+      ],
+      "sources": [
+        [
+          "UK retail-industry report (secondary)",
+          "https://retailtechinnovationhub.com/?offset=1790136995702"
+        ]
+      ]
+    },
+    {
+      "id": "earendil",
+      "desk": "Technology",
+      "kind": "Official financing follow-up · earlier discovery",
+      "date": "21 Dec 2026",
+      "title": "The business of building better AI harnesses",
+      "dek": "Earendil announced a $25 million seed round alongside its Pi Roam project.",
+      "body": [
+        "The company's 21 December announcement confirms seed financing and describes Pi Roam as an open-source environment for building, sharing and running agentic applications. This is an earlier announcement, not a fresh launch today.",
+        "The investment reflects interest in the software layer linking language models to tasks: context selection, tools, permissions, execution loops and collaboration. Identical underlying models can exhibit different costs and reliability when used by different harnesses."
+      ],
+      "sources": [
+        [
+          "Earendil official announcement",
+          "https://earendil.com/posts/announcing-roam-and-seed/"
+        ],
+        [
+          "Pi project",
+          "https://github.com/badlogic/pi-mono"
+        ]
+      ]
+    },
+    {
+      "id": "kimi-science",
+      "desk": "Science & Research",
+      "kind": "Official announcement · early release",
+      "date": "30 Dec 2026",
+      "title": "Kimi moves beyond general-purpose research",
+      "dek": "Moonshot announces a life-sciences suite connecting reusable research skills and biomedical databases.",
+      "body": [
+        "Moonshot's own research announcement describes about twenty specialised research skills and connections to more than ten biomedical databases, available through Kimi Work and Kimi.com. The company offers a research API support programme.",
+        "Domain-specific retrieval and workflows may be more useful than asking a general chatbot to recall scientific information from training. The full database register, access conditions and independent scientific evaluation were not established.",
+        "Database access is not evidence of clinical reliability or autonomous validated scientific research. Citations, methods and conclusions still require independent verification."
+      ],
+      "sources": [
+        [
+          "Moonshot official research announcement",
+          "https://www.kimi.com/news/open-model-for-science"
+        ],
+        [
+          "Kimi platform",
+          "https://www.kimi.com/"
+        ]
+      ]
+    },
+    {
+      "id": "provider-wire",
+      "desk": "AI Desk",
+      "kind": "News Wire · targeted register",
+      "date": "31 Dec 2026",
+      "title": "The year-end provider wire",
+      "dek": "A quick scan of confirmed, reported and quiet desks.",
+      "body": [
+        "Alibaba Qwen: Qwen-Image-3.5 announced. Anthropic: attempted intrusions reported stopped. ByteDance: SeedWorld announced 29 December. Google: earlier SpannerCG rediscovery. Moonshot Kimi: life-sciences suite announced. Earendil: funding announced 21 December.",
+        "OpenAI Dots UK expansion is secondary reporting only; xAI next-generation beta claims were unverified in the original run. No fresh material release was established for Z.ai GLM, Meta Llama, DeepSeek, Mistral, Tencent Hunyuan, MiniMax, NVIDIA, Apple or World Labs. This was a targeted monitoring register, not a complete first-party changelog audit.",
+        "Microsoft AI chief Mustafa Suleyman's 2027 forecasts include autonomous agents and robotics; predictions are not verified outcomes."
+      ],
+      "sources": [
+        [
+          "Alibaba Cloud release notes",
+          "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        ],
+        [
+          "Reuters reporting",
+          "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        ],
+        [
+          "ByteDance SeedWorld official announcement",
+          "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+        ],
+        [
+          "Google Cloud SpannerCG announcement",
+          "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        ],
+        [
+          "Moonshot official research announcement",
+          "https://www.kimi.com/news/open-model-for-science"
+        ],
+        [
+          "Earendil official announcement",
+          "https://earendil.com/posts/announcing-roam-and-seed/"
+        ],
+        [
+          "UK retail-industry report (secondary)",
+          "https://retailtechinnovationhub.com/?offset=1790136995702"
+        ],
+        [
+          "Reuters report of Microsoft AI chief's forecasts",
+          "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/"
+        ]
+      ]
+    },
+    {
+      "id": "token-lab",
+      "desk": "The Lab",
+      "kind": "Experiment 007 · illustrative research targets",
+      "date": "31 Dec 2026",
+      "title": "Can you cut 600,000 input tokens down to 100,000?",
+      "dek": "A controlled protocol for context-efficient coding agents — not a claim of proven savings.",
+      "body": [
+        "Use identical checkpoints, repositories, task specifications and held-out acceptance tests. Compare a conventional baseline with graph retrieval; then test context compression, adaptive retrieval, structured task memory and compressed tool outputs separately.",
+        "Reducing hypothetical cumulative input from 600,000 to 100,000 tokens is an 83.3% reduction. If output remains 380,000 tokens and is more expensive, the change in total API cost may be considerably smaller. No experiment or quality preservation has been demonstrated.",
+        "Record cumulative input, cached input, output, tool calls, latency, task success and regression failures. Conduct ablations and report both economic and token efficiency."
+      ],
+      "sources": [
+        [
+          "Google Cloud SpannerCG announcement",
+          "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        ],
+        [
+          "InclusionAI model card",
+          "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        ]
+      ]
+    },
+    {
+      "id": "inference-economics",
+      "desk": "Personal Edge",
+      "kind": "Interview and engineering skills",
+      "date": "31 Dec 2026",
+      "title": "Become an ML engineer who understands inference economics",
+      "dek": "Context engineering, caching and decoding solve different problems.",
+      "body": [
+        "Context retrieval can reduce input consumption but may miss relevant information. KV caching may reduce computation without reducing logical context length. Speculative decoding may accelerate output without reducing input volume.",
+        "Interview question: How would you reduce an AI agent's inference costs by 80% while demonstrating that task-completion quality has not deteriorated? A strong answer discusses representative baselines, ablations, caching, retrieval, statistical uncertainty and independent acceptance tests.",
+        "Understanding these distinctions is more valuable than collecting fashionable optimisation techniques."
+      ],
+      "sources": [
+        [
+          "Google Cloud SpannerCG announcement",
+          "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        ],
+        [
+          "InclusionAI model card",
+          "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        ]
+      ]
+    }
+  ],
+  "script": "Good morning. It's Thursday, the thirty-first of December, and this is the final Daily Brief of 2026. Intelligence without the nonsense.\n\nOur first story comes from Alibaba, which has introduced Qwen-Image-3.5, a new model designed to generate and edit images with greater consistency.\n\nOne of the persistent frustrations of AI image editing is that changing one element can unintentionally alter several others. Ask a model to change someone's clothing, for example, and you may discover that their facial features and the surrounding environment have also changed.\n\nAlibaba's latest model attempts to address that problem through improved visual understanding and more precise editing.\n\nThe company reports that its model can maintain pixel-level consistency through more than one hundred successive editing rounds. It can also accept up to ten reference images, combining information about people, products, environments and artistic styles.\n\nAnother useful addition is native transparency. The model can generate images with an alpha channel, allowing individual assets to be placed into websites, presentations and games without a separate background-removal process.\n\nThe published price is less than three US cents for a two-thousand-pixel-tier output image, with additional charges for reference images.\n\nThese are developer-published specifications and prices. The consistency claims have not been independently reproduced, and British account-level availability still requires verification.\n\nMoving to spatial intelligence, ByteDance has introduced SeedWorld, a programmable world model that allows users to control aspects of a simulated environment.\n\nTraditional video-generation systems produce sequences of images. World models attempt to go further by representing how environments behave when objects move, cameras change position or events occur.\n\nSeedWorld introduces controls over spatial arrangement, movement, camera viewpoints and event logic. Its developers also report native audio generation and improved consistency between viewpoints.\n\nThe potential applications include robotics simulation, filmmaking and interactive virtual environments.\n\nHowever, there is an important distinction between generating a controllable visual simulation and producing an editable three-dimensional project. ByteDance's announcement does not establish that users can export complete Unreal Engine levels or individually editable meshes.\n\nFor now, the official demonstrations are worth examining, but claims about production-ready game development would be premature.\n\nMeanwhile, Anthropic has reportedly prevented attempted intrusions around the period of Google's recently disclosed Gemini security breach.\n\nReuters reports that Anthropic found no evidence of compromised model weights, source code or data.\n\nThe company's chief executive has indicated that additional technical resources will be devoted to security, even if this slows model development.\n\nThere is no established connection between the attackers involved in the different incidents.\n\nThe broader significance is that frontier AI development increasingly involves protecting exceptionally valuable intellectual property. Laboratories are not merely defending ordinary software services. They are protecting model weights, training infrastructure and research that may have taken substantial time and resources to produce.\n\nSecurity is therefore becoming a central engineering requirement rather than something to address after the next release.\n\nOur Feature Watch desk has identified an overlooked Google Cloud development that may be particularly useful for anyone building AI agents.\n\nSpannerCG is an open-source code-graph tool that allows coding agents to query structured information about a software repository.\n\nOrdinarily, an agent may repeatedly search files, inspect definitions and trace dependencies. Each of those operations can introduce additional information into its context window.\n\nGoogle's approach allows the agent to retrieve more targeted information through a structured graph.\n\nThe company reports reductions of up to fifty per cent in token usage and sixty-five per cent in tool calls on its own evaluations.\n\nThe tool connects through the Model Context Protocol and supports coding environments including Claude Code, Codex and Google Antigravity.\n\nThese are promising figures, but they should not be interpreted as guaranteed improvements. Performance will depend on the repository, task and quality of the underlying graph.\n\nThe more interesting question is whether several optimisation techniques could be combined.\n\nCould a development task that ordinarily consumes six hundred thousand input tokens be completed with only one hundred thousand? Could it be completed with fifty thousand?\n\nThose are research targets rather than demonstrated results.\n\nTo investigate them properly, developers would need to compare identical models on identical tasks, while changing only the architecture responsible for context management.\n\nThey would also need independent tests to establish that reducing context has not caused the agent to overlook important information.\n\nAnother relevant research direction comes from InclusionAI's LLaDA3.0-Air-Preview. This model uses a self-speculative decoding technique that proposes tokens in parallel before verifying them through autoregressive computation.\n\nThe developer reports substantial speed improvements on selected tasks.\n\nHowever, faster generation and lower input consumption are different achievements. A system can generate its answers more quickly while still processing the same amount of input.\n\nThat distinction matters when designing an efficient AI architecture.\n\nElsewhere, Moonshot AI has announced a specialised Life Sciences suite through Kimi. The company says it combines approximately twenty research skills with connections to more than ten biomedical databases.\n\nSpecialised retrieval systems could help scientific assistants produce better-grounded answers than models relying solely on information encountered during training.\n\nNevertheless, database access does not automatically establish scientific accuracy. Researchers must still verify citations, methods and conclusions independently.\n\nToday's practical experiment is to build an evaluation framework for context-efficient coding agents.\n\nBegin with a conventional agent and record its cumulative input consumption, output consumption, tool calls, latency and task-completion quality.\n\nThen introduce graph-based retrieval. Repeat the same task and compare the results.\n\nNext, introduce structured task memory and compressed tool outputs separately. Measure the contribution of each change.\n\nThe goal is not simply to achieve the smallest possible token count. The goal is to preserve useful intelligence while eliminating unnecessary computation.\n\nFor aspiring machine learning engineers, this is a valuable research direction because it combines model understanding with practical system design, experimental methodology and economic analysis.\n\nAs we enter 2027, one of the industry's most important questions may no longer be how to make every model larger.\n\nIt may be how to make the intelligence we already possess substantially more useful, reliable and efficient.\n\nThat's your New Year's Eve briefing.\n\nHappy New Year. Curiosity is compulsory. Hype is optional.",
+  "audio": null
+}
